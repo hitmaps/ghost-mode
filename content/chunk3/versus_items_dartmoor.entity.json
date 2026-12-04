@@ -1,0 +1,5158 @@
+{
+  "comments": [],
+  "entities": {
+    "c005ef1e7c99a6f9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c01a16e4883ce2ed": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c01f96c4062a1722": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Shovel (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1066917f-2e04-4c54-b8cb-55cb1dcc2f26"
+        }
+      }
+    },
+    "c047f3f3d44db60b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c049996f9ef3dcaa": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Wrench (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+        }
+      }
+    },
+    "c0704df0a4e6f43a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Wrench (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+        }
+      }
+    },
+    "c074737f94ad08a6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "c074c31678a7c474": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "c07d57b8182d651d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c08b7de2d19c9b3c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Soda Can (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "c0948c5590822875": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c09ef69e04ef7656": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c09fe4c16fcccd85": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Coin (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c0b4eadc05737170": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c0c1cd5033ba3562": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c0c4420ee02d3cf9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c0ce997a30da7c45": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c0df07f082484ab3": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c0e070e8be6f2a7f": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Scissors (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6ecf1f15-453c-4783-9c70-8777c83934d7"
+        }
+      }
+    },
+    "c10a8a40e5bfcfd5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Shovel (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1066917f-2e04-4c54-b8cb-55cb1dcc2f26"
+        }
+      }
+    },
+    "c12d165309dbe0cf": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c16da73d2fba8b8d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "c1731c3a5652978a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c186166802675ad0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c1a1796069831811": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Lethal Poison Syringe (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "af9ad679-6a7c-4f8e-9700-ceb5e6887666"
+        }
+      }
+    },
+    "c1ae16745247e80d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Coin (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c1bdad3d2cfb4b88": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c1c19beaa737b5ee": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c1c32bdee0f1c7f9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c1c50c7dadd16333": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c1d147d541ac38bc": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c1df3e5aa0f83260": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c1eade9570a2bf99": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c217c13eebcadc03": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c22f2295810f34e1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c2424e97bec04c08": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c24cf9e5385e404b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c24ff8e0e7c5a489": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c25271e01e6973e0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c258ccc3b5df5c69": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Proximity Explosive (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9cd12159-8374-451a-b43a-c27060fe0bc7"
+        }
+      }
+    },
+    "c268310f6e79e5ac": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c269eb0d8d49c078": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "c27c31a1c6f6c835": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Kitchen Knife (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e17172cc-bf70-4df6-9828-d9856b1a24fd"
+        }
+      }
+    },
+    "c2961655b81573e0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c29abf70b5d87822": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "c2a4649a713dd308": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c2be9bc43aecb7a3": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c2c94fb74694e44a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "c2c9a7679b1b26ba": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c2d854003df7f3bf": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c2d890843e3f4f56": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c2e609628bcb98c9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c2e98d907df9d0f4": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "c3110b27320dff62": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "c3156a3bbc52a931": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c31cc5b2449570c0": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 21.5,
+              "y": 40.13244872895496,
+              "z": 11.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.25330595536096
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "cd6b3f4c31284bec"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c97f5f6d110c3dcd"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c8834392e44d6af9"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "ccdf8836d7c9da53"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c12d165309dbe0cf"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c46485fb36ca0ad2"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c91d6f467c63cd7b"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c0948c5590822875"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c9133b5777b8ddec"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c32201676a81a65d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "c324e54a9cba20bb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Fiber Wire (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1a11a060-358c-4054-98ec-d3491af1d7c6"
+        }
+      }
+    },
+    "c33b777d9bc8dfeb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c3624d800dfa25cf": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c364c63ad35e4df6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Scissors (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6ecf1f15-453c-4783-9c70-8777c83934d7"
+        }
+      }
+    },
+    "c377523805b6f4c5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "c3be0a7680a15a37": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c3d918f9b87189e1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c3e321d55fcd1a0a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "c3eabedc6d942de5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "c405105eb57f9981": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -9.403610563279386,
+              "y": 32.0,
+              "z": 18.000139236450195
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 179.45729195475178
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c9a797fe7eb1d277"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cfb19eac8dd0cb45"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c6b22f77563b49c6"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "cca56ef33491eff5"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c09ef69e04ef7656"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c0ce997a30da7c45"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "ce00158517a7b316"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c616da59cf31336e"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c1eade9570a2bf99"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c41b2365e3b225c1": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_ToolsB",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 38.62062454223633,
+              "y": -29.36950216497091,
+              "z": 1.5896436153943028
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -45.00922482970929
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c2c94fb74694e44a"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c29abf70b5d87822"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c79a51efa0c968b7"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c2e98d907df9d0f4"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cd26a087c4faf489"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "cd14ab808caad4d1"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c790c842c426bccb"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "ccc2806dd1cc2727"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cbed841830174d91"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c436510ef15d4d53": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c43d77fcb849e828": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c44f172299398365": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c4563111505fe808": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c46242d95b821e21": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Propane Flask (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a8a0c154-c36f-413e-8f29-b83a1b7a22f0"
+        }
+      }
+    },
+    "c46485fb36ca0ad2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "c467035fc8c4568e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c4675d433a53e4dc": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Fire Extinguisher (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d64eb5f2-1e9b-402d-855b-c714cfde50db"
+        }
+      }
+    },
+    "c4818ca331b46d38": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Kitchen Knife (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e17172cc-bf70-4df6-9828-d9856b1a24fd"
+        }
+      }
+    },
+    "c492cb0fefb9d678": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c49499f779f96140": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c49b3f233f0ca844": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Wrench (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+        }
+      }
+    },
+    "c4a23818793343b2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c4a4c022ed51df1d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c4c4ae27143e63b1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Soda Can (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "c4c752ce134a532f": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Coin (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c4d908eedc4601f2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Scissors (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6ecf1f15-453c-4783-9c70-8777c83934d7"
+        }
+      }
+    },
+    "c4d94633cf7a4ef9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c4d993364f630a23": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c4f9b51fafb9a94e": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "4115e440-fdf8-44d2-a3ba-a1bb2285e542"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "29389af2-4fe4-4f72-917a-d9747adc0f3d"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "88246749-2118-2101-5575-991052571240"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 21.432671074443086,
+              "y": 49.649061208188904,
+              "z": 3.9552293494831265
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.06328986028942
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c5045a3f1cf01429": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c515a0711dd8247a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c51edcf5ccba9754": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Coin (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c5242dcce11335e1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Kitchen Knife (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e17172cc-bf70-4df6-9828-d9856b1a24fd"
+        }
+      }
+    },
+    "c546f647f15d0290": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c5588e10d110f547": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Soda Can (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "c55ef9f8d729ce83": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c560346bcd4a304c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Fire Axe (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "0f1cb54c-aa6e-4f1d-b561-475ee0e12c82"
+        }
+      }
+    },
+    "c562a0b14cc9ea12": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c5995f6b90b413ab": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c5a492ebc1c74c4d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c5a61a2db6a15f1d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Coin (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c5aaaec2aedf2721": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c5b6d0fddd099658": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 18.438796863912817,
+              "y": -86.23069763183594,
+              "z": -0.5609337091445923
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -118.38394434465359
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c546f647f15d0290"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c836765fbce7e18c"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c9dbd60a5dbac740"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8d427fa34d84a96"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cf796fa16edc0a1d"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "cd5cf7e792a69c19"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c6dec5987d29621e"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "ce00fff015eab287"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c7354b7ed5840c9a"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c5b7c4a832b49c92": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c5c57e9b89b620a9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Fiber Wire (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1a11a060-358c-4054-98ec-d3491af1d7c6"
+        }
+      }
+    },
+    "c5c58f02e6da59f9": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 12.113630762461137,
+              "y": 51.092613220214844,
+              "z": 18.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 89.60066755953225
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8bf415145b94d74"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c49499f779f96140"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "cfd8de0639d434f8"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c5995f6b90b413ab"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c005ef1e7c99a6f9"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "cdbf1c34e2dc1b6f"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c2961655b81573e0"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "ceb4a875194b71b9"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cd66d4b5b651e741"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c5c9e8aaf9c6af2d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c5d3bdec7fffadb3": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c5ef4c7aeee991d7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c5f4e07d7a961b40": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c613c6223d748de2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c616da59cf31336e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c61d53bcb35fa6e1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c62be58fb8f3e3f8": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c6302ed82e1e85db": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c63b51946124d1e7": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "4115e440-fdf8-44d2-a3ba-a1bb2285e542"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "88246749-2118-2101-5575-991052571240"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "18d4c347-2776-4332-92fb-5eb44aaca08f"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "29389af2-4fe4-4f72-917a-d9747adc0f3d"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -19.37450408935547,
+              "y": 33.180885314941406,
+              "z": 25.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.25516350181182
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c63d8da04661b489": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c651669dfd1d0b3c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Fire Axe (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "0f1cb54c-aa6e-4f1d-b561-475ee0e12c82"
+        }
+      }
+    },
+    "c65b753075723e2a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c66c2da460f456e6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c6774d51200b0331": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_ToolsA",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -9.765996717963342,
+              "y": 30.93131336412235,
+              "z": 11.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 180.17340099475754
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c6799941beeb3fe9"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cc329ea925346693"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "ce31512b07963a26"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "cfac9eeb5d5bcd7f"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c74f97575eb9902a"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c27c31a1c6f6c835"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "cca030ab47f63eab"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c94bc70fcd5897ce"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cd15f9ccf122c15c"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c6799941beeb3fe9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Scissors (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6ecf1f15-453c-4783-9c70-8777c83934d7"
+        }
+      }
+    },
+    "c689130423f582bd": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Hammer (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "3c24c96a-557c-472a-9d71-1a235d7383a7"
+        }
+      }
+    },
+    "c691197cd4fd4fd0": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 26.630464553833008,
+              "y": 110.4118423461914,
+              "z": -1.6577541828155518e-06
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 181.20139207215163
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "cd40bb7ded837ace"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c65b753075723e2a"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c467035fc8c4568e"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c1c50c7dadd16333"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c90e630fc8e47371"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c613c6223d748de2"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c84228d248963b64"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "cbcb6012fa4209f5"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cdf2e4e2f1d70561"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c697c51b2d4b3b5e": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "18d4c347-2776-4332-92fb-5eb44aaca08f"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "ffb2e3a8-728b-4a54-95cb-55eaf616b422"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "dc3c386d-52c2-4e17-855d-6c15e080ccf3"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -69.50968151420952,
+              "y": -42.983192443847656,
+              "z": -0.8666937351226807
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 96.08580265858981
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c6a9e4874d1c0727": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -10.560682545012256,
+              "y": 6.016827583312988,
+              "z": 3.9609565044379877
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.6797458267776
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c771b272b615b3fb"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c8f62446a4586ca6"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "ce4a8c20358da839"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c268310f6e79e5ac"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c2d854003df7f3bf"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c4a4c022ed51df1d"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c63d8da04661b489"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c79dbfd703fb6bd3"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c5a492ebc1c74c4d"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c6b22f77563b49c6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c6dec5987d29621e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "c6ee07c794ab31fb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c6f93531b72dcc48": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "c701afdc7b9a036f": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -131.15270204613964,
+              "y": 17.182357788085938,
+              "z": -0.030255059738104773
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -86.44890310613576
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "ce0e152765be3105"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c3156a3bbc52a931"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c24cf9e5385e404b"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8f7fa5238cb130a"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cf9a8d0de0a2f58a"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "caf7b28eeced57e3"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "cf562d6947fe255d"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c25271e01e6973e0"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "ce8f1f3a949a7e35"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c702e7b1f702e0bf": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 21.697982639957726,
+              "y": 52.56214350158911,
+              "z": 11.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.7994170117796078
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8424188316984dd"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c4d94633cf7a4ef9"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c07d57b8182d651d"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c44f172299398365"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5f4e07d7a961b40"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c5045a3f1cf01429"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c4a23818793343b2"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c2d890843e3f4f56"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c562a0b14cc9ea12"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c709cd0704996f06": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "c727d596cfccc106": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Propane Flask (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a8a0c154-c36f-413e-8f29-b83a1b7a22f0"
+        }
+      }
+    },
+    "c7354b7ed5840c9a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c7411f56eb22a76c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c74f97575eb9902a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Shovel (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1066917f-2e04-4c54-b8cb-55cb1dcc2f26"
+        }
+      }
+    },
+    "c771b272b615b3fb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c77842f8369e23b0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c782817574e04ca9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Nitroglycerin (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "af8a7b6c-692c-4a76-b9bc-2b91ce32bcbc"
+        }
+      }
+    },
+    "c790c842c426bccb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Propane Flask (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a8a0c154-c36f-413e-8f29-b83a1b7a22f0"
+        }
+      }
+    },
+    "c7938f0b843c12b7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c79a51efa0c968b7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Coin (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c79dbfd703fb6bd3": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "c7acc99c73948dba": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c7c664b97ef5e0e1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c7dd9dd8e739aa50": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Soda Can (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "c7df5b1af11433c1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Flash Grenade (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "042fae7b-fe9e-4a83-ac7b-5c914a71b2ca"
+        }
+      }
+    },
+    "c7e51c1f315ec042": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Shovel (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1066917f-2e04-4c54-b8cb-55cb1dcc2f26"
+        }
+      }
+    },
+    "c7f69ff41a5851e6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c81022356531995e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c820d412905ea2a9": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "88246749-2118-2101-5575-991052571240"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "dc3c386d-52c2-4e17-855d-6c15e080ccf3"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "ffb2e3a8-728b-4a54-95cb-55eaf616b422"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -12.0936279296875,
+              "y": 38.7724723815918,
+              "z": 4.000002384185791
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -134.97579017213886
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c836765fbce7e18c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c8392bb7bb6f76a6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c84228d248963b64": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c8424188316984dd": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c848a86eecbe9907": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Fiber Wire (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1a11a060-358c-4054-98ec-d3491af1d7c6"
+        }
+      }
+    },
+    "c8495ddfbca52db4": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -134.85354614257813,
+              "y": 49.7164733418906,
+              "z": -0.022388745099306107
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 181.52562267602693
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "cb9efaca4068082b"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c55ef9f8d729ce83"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c01a16e4883ce2ed"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c24ff8e0e7c5a489"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c0c1cd5033ba3562"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c186166802675ad0"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c5ef4c7aeee991d7"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c3624d800dfa25cf"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c4d993364f630a23"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c8834392e44d6af9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c88886df35507a4d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c8888932dbfbb549": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c895fed83efd64d7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Coin (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "c8a7ec2af3171599": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "c8bf415145b94d74": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "c8d427fa34d84a96": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c8f62446a4586ca6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "c8f7fa5238cb130a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "c9084fbb91a87028": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "c90e630fc8e47371": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "c9133b5777b8ddec": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c91d6f467c63cd7b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c949b390eef6c7c4": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c94bc70fcd5897ce": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Fire Extinguisher (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d64eb5f2-1e9b-402d-855b-c714cfde50db"
+        }
+      }
+    },
+    "c94c5433888eec68": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c94e2a653560c5f7": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "12f5bdb5-7e71-4f48-9740-13d0211f48c6"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "4115e440-fdf8-44d2-a3ba-a1bb2285e542"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "29389af2-4fe4-4f72-917a-d9747adc0f3d"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 27.903216195265262,
+              "y": 26.229394912719727,
+              "z": 16.016014099121094
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 90.326555642611
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "c953e2a07e8856a0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "c96053d3f26666e5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Shovel (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1066917f-2e04-4c54-b8cb-55cb1dcc2f26"
+        }
+      }
+    },
+    "c97f5f6d110c3dcd": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c9a797fe7eb1d277": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "c9dbd60a5dbac740": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "c9de171dd0da5c02": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "c9e0be22a7f0c1d6": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 35.498878479003906,
+              "y": 5.72520637512207,
+              "z": 3.000002861022949
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.25275013955135
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c709cd0704996f06"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "ccdfd1233f5b17be"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c43d77fcb849e828"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c77842f8369e23b0"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c7f69ff41a5851e6"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "ca5377934ace1b9e"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "cb23d9d1f095024b"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c2be9bc43aecb7a3"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cbbea3370d47b228"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ca07b2d5f9d3c21e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Remote Explosive (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "cdee6326-80f5-4979-bc73-6e6a732d91a2"
+        }
+      }
+    },
+    "ca0cd8988a785728": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_ToolsA",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 66.06655883789063,
+              "y": -119.68500518798828,
+              "z": 0.7258657813072205
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 180.0
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c4c4ae27143e63b1"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5242dcce11335e1"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "cca25c001879589a"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "cbf7bbcce53e5426"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c1ae16745247e80d"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "cb6cefff7fee3e38"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c7e51c1f315ec042"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c4d908eedc4601f2"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cc51e1789d42471a"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ca2322b8580abb72": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 28.44656192542852,
+              "y": 7.160144608285,
+              "z": 3.9552404499379623
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.39683001386061
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c1df3e5aa0f83260"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cd3b6062412fe291"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "cb2c6fcfdc9be1b1"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c0df07f082484ab3"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c62be58fb8f3e3f8"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c3eabedc6d942de5"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c436510ef15d4d53"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c1c19beaa737b5ee"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c3be0a7680a15a37"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ca2a8dc5efca1f8e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "ca4d79a5ea2ddc6b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "ca5377934ace1b9e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "ca7c085566349819": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "ca882faec3890f8a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Screwdriver (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "12cb6b51-a6dd-4bf5-9653-0ab727820cac"
+        }
+      }
+    },
+    "caa4f2731311979d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "cadf0e107b255cc2": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Special",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -20.366812320604833,
+              "y": 127.25810751849849,
+              "z": -1.5981495380401611e-06
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.5622594199959839
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "ca07b2d5f9d3c21e"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cc42ce482c9657a2"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c7df5b1af11433c1"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "cccd7d0853220b7c"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cd184118309d0492"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "cd6628485efc751a"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c1a1796069831811"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c782817574e04ca9"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c258ccc3b5df5c69"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "caf7b28eeced57e3": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "cafd23aa42e4a5c6": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 10.49468994140625,
+              "y": 40.99874496459961,
+              "z": 25.000001907348633
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 90.67588638960653
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8392bb7bb6f76a6"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "ced62f2e587fcb99"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c1c32bdee0f1c7f9"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c6f93531b72dcc48"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c2a4649a713dd308"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c2e609628bcb98c9"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c5c9e8aaf9c6af2d"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "cec8fb9d2d2ab4f7"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c9084fbb91a87028"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cb23d9d1f095024b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "cb2c6fcfdc9be1b1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "cb5bec4f3a76b3ec": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 28.050365447998047,
+              "y": 169.07838439941406,
+              "z": -0.6252910494804382
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 40.88619179330502
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c7c664b97ef5e0e1"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cd26e9d66f532dbb"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c3d918f9b87189e1"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c88886df35507a4d"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cf8ebf940e332e9b"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c0b4eadc05737170"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "cd479c758f0a782e"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "ca2a8dc5efca1f8e"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c7411f56eb22a76c"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cb6cefff7fee3e38": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Screwdriver (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "12cb6b51-a6dd-4bf5-9653-0ab727820cac"
+        }
+      }
+    },
+    "cb938285718bda2d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Propane Flask (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "a8a0c154-c36f-413e-8f29-b83a1b7a22f0"
+        }
+      }
+    },
+    "cb9e96fc1e1f2c7f": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Fire Extinguisher (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d64eb5f2-1e9b-402d-855b-c714cfde50db"
+        }
+      }
+    },
+    "cb9efaca4068082b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cbbea3370d47b228": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "cbcb6012fa4209f5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "cbcdebd7a3d6a482": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "cbdd7fa4f9a466a7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Hammer (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "3c24c96a-557c-472a-9d71-1a235d7383a7"
+        }
+      }
+    },
+    "cbe948aee758dec7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cbed841830174d91": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Fire Axe (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "0f1cb54c-aa6e-4f1d-b561-475ee0e12c82"
+        }
+      }
+    },
+    "cbf7bbcce53e5426": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Screwdriver (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "12cb6b51-a6dd-4bf5-9653-0ab727820cac"
+        }
+      }
+    },
+    "cc329ea925346693": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Coin (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "cc42ce482c9657a2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Emetic Poison Syringe (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "261f1057-b1b2-4fe0-bd0d-b621102972c8"
+        }
+      }
+    },
+    "cc51e1789d42471a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Fire Extinguisher (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d64eb5f2-1e9b-402d-855b-c714cfde50db"
+        }
+      }
+    },
+    "cc6646d9b4894ecb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "cc6801056ead74b1": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_ToolsB",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 5.437482313737196,
+              "y": 3.2079113572897433,
+              "z": 18.000003814697266
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -41.44236267379716
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c848a86eecbe9907"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "ce6ef720a0b64ef2"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c689130423f582bd"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c651669dfd1d0b3c"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cf970004c48ebd38"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c3e321d55fcd1a0a"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c4c752ce134a532f"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c46242d95b821e21"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c7dd9dd8e739aa50"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cc830f0db333f974": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 30.565846015877504,
+              "y": 27.49139976501465,
+              "z": 11.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -89.14124248727708
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "cf25a6cbe95082c6"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c22f2295810f34e1"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "cf7f5f79bac0bb94"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "ce8d8fb0854139af"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cee3d41205c2febc"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c6ee07c794ab31fb"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c33b777d9bc8dfeb"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5b7c4a832b49c92"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cfa16a121eac8fdd"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cca030ab47f63eab": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Screwdriver (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "12cb6b51-a6dd-4bf5-9653-0ab727820cac"
+        }
+      }
+    },
+    "cca25c001879589a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Wrench (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+        }
+      }
+    },
+    "cca56ef33491eff5": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "ccc2806dd1cc2727": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Fiber Wire (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1a11a060-358c-4054-98ec-d3491af1d7c6"
+        }
+      }
+    },
+    "ccca4919371bc653": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "cccd7d0853220b7c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Music Distraction (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "2880296a-1014-4147-828a-80d82d4404fe"
+        }
+      }
+    },
+    "ccd5f7e38a04825b": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Ghost",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -20.23572861379442,
+              "y": -47.672603607177734,
+              "z": 1.4920706748962402
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 45.47911530983056
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "ca7c085566349819"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "cbe948aee758dec7"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "ce41901cdbd3c7ff"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c66c2da460f456e6"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cf47f5fd9f5a81eb"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c61d53bcb35fa6e1"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "ca4d79a5ea2ddc6b"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c2c9a7679b1b26ba"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c7acc99c73948dba"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ccdf8836d7c9da53": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "ccdfd1233f5b17be": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "ccf22176be0adc17": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "29389af2-4fe4-4f72-917a-d9747adc0f3d"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "ffb2e3a8-728b-4a54-95cb-55eaf616b422"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "18d4c347-2776-4332-92fb-5eb44aaca08f"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 24.980573654174805,
+              "y": 60.109294702234145,
+              "z": 1.0002548694610596
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -90.30946310312143
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cd14ab808caad4d1": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Hammer (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "3c24c96a-557c-472a-9d71-1a235d7383a7"
+        }
+      }
+    },
+    "cd15f9ccf122c15c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Soda Can (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "cd184118309d0492": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Big One Firecracker (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "ec31f55f-6109-4f97-9286-8f59fae666f6"
+        }
+      }
+    },
+    "cd26a087c4faf489": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Soda Can (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "cd26e9d66f532dbb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "cd3b6062412fe291": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "cd40bb7ded837ace": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cd479c758f0a782e": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "cd5cf7e792a69c19": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "cd6628485efc751a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Remote Taser (Crate_Special)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "021ed731-eebc-400a-9658-8f6fc5af9da6"
+        }
+      }
+    },
+    "cd66d4b5b651e741": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cd6b3f4c31284bec": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Sieger 300 Advanced (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "907e0277-7806-42a4-b4b2-338cf8dd9391"
+        }
+      }
+    },
+    "cdbf1c34e2dc1b6f": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Ghost Coin (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e6fb31e2-218e-40ff-a4ec-43a79604cfd7"
+        }
+      }
+    },
+    "cde3f3f28f628e0c": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Fire Axe (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "0f1cb54c-aa6e-4f1d-b561-475ee0e12c82"
+        }
+      }
+    },
+    "cdf2e4e2f1d70561": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "ce00158517a7b316": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "ce00fff015eab287": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 DAK X2 (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "d75bef38-8a65-45f6-9cd1-ca5e23e2f79a"
+        }
+      }
+    },
+    "ce0e152765be3105": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "ce31512b07963a26": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Coin (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "dda002e9-02b1-4208-82a5-cf059f3c79cf"
+        }
+      }
+    },
+    "ce360130e20f74cd": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_ToolsA",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -62.8024548569804,
+              "y": 40.71617889404297,
+              "z": 1.0798132419586182
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 90.89846905788295
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c049996f9ef3dcaa"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c10a8a40e5bfcfd5"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c96053d3f26666e5"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c5a61a2db6a15f1d"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cb9e96fc1e1f2c7f"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "ca882faec3890f8a"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c364c63ad35e4df6"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5588e10d110f547"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c4818ca331b46d38"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ce38bb3415b17a04": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Screwdriver (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "12cb6b51-a6dd-4bf5-9653-0ab727820cac"
+        }
+      }
+    },
+    "ce41901cdbd3c7ff": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "ce4a8c20358da839": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "ce61a772d74224eb": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_outfits_crossghost.entitytemplate].pc_entitytype",
+      "name": "Disguise crate",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "Outfit_L_New_Id": {
+          "type": "ZGuid",
+          "value": "7062bd6b-4926-4ab3-932c-de7d63c095b7"
+        },
+        "Outfit_L_New_Id_1": {
+          "type": "ZGuid",
+          "value": "88246749-2118-2101-5575-991052571240"
+        },
+        "Outfit_R_New_Id": {
+          "type": "ZGuid",
+          "value": "ffb2e3a8-728b-4a54-95cb-55eaf616b422"
+        },
+        "Outfit_R_New_Id_1": {
+          "type": "ZGuid",
+          "value": "c3349736-91d1-48e3-bc62-fc16a7d8d6f1"
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -44.42363909404531,
+              "y": 93.14725494384766,
+              "z": 0.9475216269493103
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 89.80066993599408
+            }
+          }
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ce6ef720a0b64ef2": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Cleaver (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "1bbf0ed5-0515-4599-a4c9-454ce59cff44"
+        }
+      }
+    },
+    "ce73484be02a73a5": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 81.589599609375,
+              "y": 27.91360092163086,
+              "z": -0.8958660364151001
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 62.17805806622367
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c047f3f3d44db60b"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c7938f0b843c12b7"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c8a7ec2af3171599"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c8888932dbfbb549"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "cbcdebd7a3d6a482"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "caa4f2731311979d"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c2424e97bec04c08"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5d3bdec7fffadb3"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "cc6646d9b4894ecb"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ce8d8fb0854139af": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "ce8f1f3a949a7e35": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Jaeger Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "eedb7f84-896d-403b-905b-11b105e7ce35"
+        }
+      }
+    },
+    "ce9294e221ce8582": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": 11.550758785231398,
+              "y": 5.441543910056031,
+              "z": 11.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 89.40164069229554
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c9de171dd0da5c02"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c5aaaec2aedf2721"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "cfddef7d088137f8"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c515a0711dd8247a"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c1d147d541ac38bc"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c81022356531995e"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c217c13eebcadc03"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c1731c3a5652978a"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "ccca4919371bc653"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "ceb4a875194b71b9": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cec8fb9d2d2ab4f7": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R2 ICA19 Chrome (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "341ba426-d52d-4ae3-97a9-40b9b3633d76"
+        }
+      }
+    },
+    "ced62f2e587fcb99": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "cee3d41205c2febc": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Flash Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6b55c267-c83d-494e-85df-5b4c81439bf6"
+        }
+      }
+    },
+    "cef781647493125d": {
+      "blueprint": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/setpieces/setpieces_vsrace.template?/setpiece_vs_pickupcrate_items.entitytemplate].pc_entitytype",
+      "name": "Crate_Weapons",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "IsOpen": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eRoomBehaviour": {
+          "type": "ZSpatialEntity.ERoomBehaviour",
+          "value": "ROOM_DYNAMIC"
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -41.500572204589844,
+              "y": 22.70599932229153,
+              "z": 3.953011692376207
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 180.75629232150388
+            }
+          }
+        },
+        "m_rMainItemKeyl1": {
+          "type": "SEntityTemplateReference",
+          "value": "c1bdad3d2cfb4b88"
+        },
+        "m_rMainItemKeyl2": {
+          "type": "SEntityTemplateReference",
+          "value": "c492cb0fefb9d678"
+        },
+        "m_rMainItemKeyl3": {
+          "type": "SEntityTemplateReference",
+          "value": "c6302ed82e1e85db"
+        },
+        "m_rMainItemKeym1": {
+          "type": "SEntityTemplateReference",
+          "value": "c074c31678a7c474"
+        },
+        "m_rMainItemKeym2": {
+          "type": "SEntityTemplateReference",
+          "value": "c953e2a07e8856a0"
+        },
+        "m_rMainItemKeym3": {
+          "type": "SEntityTemplateReference",
+          "value": "c0c4420ee02d3cf9"
+        },
+        "m_rMainItemKeyr1": {
+          "type": "SEntityTemplateReference",
+          "value": "c949b390eef6c7c4"
+        },
+        "m_rMainItemKeyr2": {
+          "type": "SEntityTemplateReference",
+          "value": "c94c5433888eec68"
+        },
+        "m_rMainItemKeyr3": {
+          "type": "SEntityTemplateReference",
+          "value": "c4563111505fe808"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
+    "cf25a6cbe95082c6": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L1 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "cf47f5fd9f5a81eb": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Ghost Freeze Grenade (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "244e6c4b-774c-4f0c-8d4d-27e74d782a7a"
+        }
+      }
+    },
+    "cf506de4938f4eb0": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Kitchen Knife (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "e17172cc-bf70-4df6-9828-d9856b1a24fd"
+        }
+      }
+    },
+    "cf562d6947fe255d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R1 Dart Gun (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "26b5496d-9a8c-4059-9d69-d8712078a33c"
+        }
+      }
+    },
+    "cf796fa16edc0a1d": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "cf7f5f79bac0bb94": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "cf8ebf940e332e9b": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "cf970004c48ebd38": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Crowbar (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "01ed6d15-e26e-4362-b1a6-363684a7d0fd"
+        }
+      }
+    },
+    "cf9a8d0de0a2f58a": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Striker (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "15291f69-88d0-4a8f-b31b-71605ba5ff38"
+        }
+      }
+    },
+    "cfa16a121eac8fdd": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "R3 Ghost Outfit Manipulator (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "9801a570-06d7-45e4-a798-39d14da3062a"
+        }
+      }
+    },
+    "cfac9eeb5d5bcd7f": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M1 Wrench (Crate_ToolsA)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6adddf7e-6879-4d51-a7e2-6a25ffdca6ae"
+        }
+      }
+    },
+    "cfb19eac8dd0cb45": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L2 Rude Ruby (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "092f6514-c34e-4d04-8d28-7ebbe14230d1"
+        }
+      }
+    },
+    "cfd02e9372375676": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Soda Can (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "cfd8de0639d434f8": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Ghost Proximity Mine (Crate_Ghost)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "f6878af9-2f91-4807-ac04-edcc0a47491d"
+        }
+      }
+    },
+    "cfddef7d088137f8": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "L3 Enram HV Covert (Crate_Weapons)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "6110440f-d8e1-4c35-8043-5c513f6b15a1"
+        }
+      }
+    },
+    "cfe0651f994a1900": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M2 Hammer (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "3c24c96a-557c-472a-9d71-1a235d7383a7"
+        }
+      }
+    },
+    "cfe2928f8bf27c59": {
+      "blueprint": "[modules:/zitemrepositorykeyentity.class].pc_entityblueprint",
+      "factory": "[modules:/zitemrepositorykeyentity.class].pc_entitytype",
+      "name": "M3 Soda Can (Crate_ToolsB)",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_RepositoryId": {
+          "type": "ZGuid",
+          "value": "004ecac9-6aee-4b30-a073-4399a94535d8"
+        }
+      }
+    },
+    "fffffffffffffffe": {
+      "blueprint": "[modules:/zspatialentity.class].pc_entityblueprint",
+      "factory": "[modules:/zspatialentity.class].pc_entitytype",
+      "name": "Scene",
+      "parent": null
+    }
+  },
+  "externalScenes": [],
+  "extraBlueprintDependencies": [],
+  "extraFactoryDependencies": [],
+  "overrideDeletes": [],
+  "pinConnectionOverrideDeletes": [],
+  "pinConnectionOverrides": [],
+  "propertyOverrides": [],
+  "quickEntityVersion": 3.1,
+  "rootEntity": "fffffffffffffffe",
+  "subType": "brick",
+  "tbluHash": "0094C14AF1B0F585",
+  "tempHash": "00640D8A77A5314B"
+}
