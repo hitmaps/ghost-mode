@@ -137,21 +137,6 @@
     },
     {
       "name": "GhostModeCreator start pair v1",
-      "parent": "d69804426d26f29a",
-      "text": "{\"p1\":\"d72ccf7e6ea10b59\",\"respawn\":[\"d865e1b36e771c06\",\"d1908b7400e92a59\"]}"
-    },
-    {
-      "name": "GhostModeCreator intro v1",
-      "parent": "d69804426d26f29a",
-      "text": "{\"group\":\"d02926f0c73767cf\",\"hold\":\"da32cf6fb3ca272c\",\"spawners\":[\"d624457ecf8583e7\",\"d11500e17e4b92c9\",\"d8ba195d9f869236\"]}"
-    },
-    {
-      "name": "GhostModeCreator intro v1",
-      "parent": "d72ccf7e6ea10b59",
-      "text": "{\"group\":\"dff5aa5f9387664b\",\"hold\":\"de8c87e5d111d43b\",\"spawners\":[\"d35c95600c8495e2\",\"d5080c261d173318\",\"daed7caac572e90e\"]}"
-    },
-    {
-      "name": "GhostModeCreator start pair v1",
       "parent": "d28e131e756d0822",
       "text": "{\"p1\":\"d8e379880d7a504e\",\"respawn\":[\"d24b264ef422ce83\",\"d1d809eeb57ed485\"]}"
     },
@@ -209,6 +194,21 @@
       "name": "GhostModeCreator intro v1",
       "parent": "dd2d26970e481695",
       "text": "{\"group\":\"de6519f6746b99b2\",\"hold\":\"d70b6ed314ee012e\",\"spawners\":[\"d0f2260cc46f329e\",\"d7ac7efb44c995e9\",\"d8e9e26da18eab1e\"]}"
+    },
+    {
+      "name": "GhostModeCreator start pair v1",
+      "parent": "da7df9b0faa9f82d",
+      "text": "{\"p1\":\"d2309ca506810178\",\"respawn\":[\"da8b81ca48f0b4dc\",\"d26acd60fe999a74\"]}"
+    },
+    {
+      "name": "GhostModeCreator intro v1",
+      "parent": "da7df9b0faa9f82d",
+      "text": "{\"group\":\"dfebf02800c5c8b5\",\"hold\":\"d5c19b632d38b211\",\"spawners\":[\"d290149b4cdba883\",\"df63592bcf35ef12\",\"de52e734e3b7a75d\"]}"
+    },
+    {
+      "name": "GhostModeCreator intro v1",
+      "parent": "d2309ca506810178",
+      "text": "{\"group\":\"dca856e444361861\",\"hold\":\"d8f35050d5bf4dbc\",\"spawners\":[\"d420aa8d45ea0f77\",\"d74689fc89451a60\",\"d93674b7e1481b85\"]}"
     }
   ],
   "entities": {
@@ -277,11 +277,33 @@
       "name": "HeroItemAction 1",
       "parent": "d07a83c61a8f805b"
     },
-    "d02926f0c73767cf": {
-      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
-      "factory": "[modules:/zentity.class].pc_entitytype",
-      "name": "Intro New start P0",
-      "parent": "fffffffffffffffe"
+    "d024e8573de6f44d": {
+      "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
+      "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
+      "name": "ActiveCameraItem",
+      "parent": "d85820745d892078",
+      "properties": {
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 13631488
+          }
+        },
+        "m_pCamera": {
+          "type": "SEntityTemplateReference",
+          "value": {
+            "exposedEntity": "CameraEntity01",
+            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+            "ref": "11b420629d3ee72e"
+          }
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
     },
     "d02ffa6bcd4dc6b0": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
@@ -428,30 +450,25 @@
         }
       }
     },
-    "d0570c2398b51a6c": {
-      "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
-      "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
-      "name": "ActiveCameraItem",
-      "parent": "d36a9cb675659974",
+    "d04bd07d221bc6fe": {
+      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+      "factory": "[modules:/zentitygroup.class].pc_entitytype",
+      "name": "EntityTrack_ Agent47_Default",
+      "parent": "d6c7ed978246643a",
       "properties": {
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 13631488
-          }
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d298db50dfcd6688",
+            "d26d43e819d209c4"
+          ]
         },
-        "m_pCamera": {
+        "m_targetEntity": {
           "type": "SEntityTemplateReference",
           "value": {
-            "exposedEntity": "CameraEntity01",
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
             "ref": "11b420629d3ee72e"
-          }
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
           }
         }
       }
@@ -562,6 +579,29 @@
           "value": "dff9d427e3fc0114"
         }
       }
+    },
+    "d0905c8e92e0e03d": {
+      "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+      "events": {
+        "Out01": {
+          "SpawnItem": [
+            "d290149b4cdba883"
+          ]
+        },
+        "Out02": {
+          "SpawnItem": [
+            "df63592bcf35ef12"
+          ]
+        },
+        "Out03": {
+          "SpawnItem": [
+            "de52e734e3b7a75d"
+          ]
+        }
+      },
+      "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+      "name": "SignalFork_Void",
+      "parent": "d6b0af3e7df43c0a"
     },
     "d0978e0c931dfc06": {
       "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
@@ -678,6 +718,37 @@
         }
       }
     },
+    "d0b10b5600e7c6d2": {
+      "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+      "name": "TrajectoryResourceItem",
+      "parent": "d9052afb9c1b199c",
+      "properties": {
+        "m_animationResourceID": {
+          "type": "ZRuntimeResourceID",
+          "value": {
+            "flag": "5F",
+            "resource": "003053B120D24A7C"
+          }
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 7340032
+          }
+        },
+        "m_eCoordinateSpace": {
+          "type": "ECoordinateSpace",
+          "value": "CSPACE_SEQUENCE_ORIGIN"
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 6291456
+          }
+        }
+      }
+    },
     "d0b50f6b8c6a5674": {
       "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
@@ -720,36 +791,6 @@
             "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
             "ref": "11b420629d3ee72e"
           }
-        }
-      }
-    },
-    "d0c30c033054358b": {
-      "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
-      "name": "MorphemeBoneTrack",
-      "parent": "d583ff117fa219e1",
-      "properties": {
-        "m_aItems": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": []
-        },
-        "m_bRunAIInGaps": {
-          "type": "bool",
-          "value": true
-        },
-        "m_bUpperBody": {
-          "type": "bool",
-          "value": false
-        },
-        "m_entityGroup": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "d583ff117fa219e1"
-        },
-        "m_sSlotName": {
-          "type": "ZString",
-          "value": "FullBody"
         }
       }
     },
@@ -1118,6 +1159,12 @@
         }
       }
     },
+    "d0fbf67be716a9b0": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 1",
+      "parent": "d6b0af3e7df43c0a"
+    },
     "d1014f1135a24fdc": {
       "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
@@ -1199,53 +1246,6 @@
           "postInit": true,
           "type": "SEntityTemplateReference",
           "value": "dd958aa9b8a1ab80"
-        }
-      }
-    },
-    "d11500e17e4b92c9": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "d788f0a4316e5bb1"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "d788f0a4316e5bb1"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_02",
-      "parent": "d5d444a30b45594a",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.965824127197266,
-              "y": 280.4143981933594,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
         }
       }
     },
@@ -1617,6 +1617,29 @@
           "type": "ZGameTime",
           "value": {
             "m_nTicks": 0
+          }
+        }
+      }
+    },
+    "d13b7b4c8700a102": {
+      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+      "factory": "[modules:/zentitygroup.class].pc_entitytype",
+      "name": "EntityTrack_ Agent47_Default",
+      "parent": "d1d33a31605ff0c2",
+      "properties": {
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d45255a706cd46fb",
+            "d84c50a6299a4dd3"
+          ]
+        },
+        "m_targetEntity": {
+          "type": "SEntityTemplateReference",
+          "value": {
+            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -2182,33 +2205,11 @@
         }
       }
     },
-    "d1908b7400e92a59": {
-      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
-      "name": "New start P1 respawn",
-      "parent": "de688ccf7288e5ba",
-      "properties": {
-        "m_eidParent": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.6318291376082,
-              "y": 279.04083530316393,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": -87.1286283752003
-            }
-          }
-        }
-      }
+    "d18f1e18a5c2dcc9": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "Gameplay_Start",
+      "parent": "dfebf02800c5c8b5"
     },
     "d19c0b50ba13f1b2": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
@@ -2262,12 +2263,6 @@
           "value": "d3b7038c626138df"
         }
       }
-    },
-    "d1a24114bf7b3469": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 3",
-      "parent": "d8b0664d701567ec"
     },
     "d1a397d861a83679": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
@@ -2574,6 +2569,61 @@
         }
       }
     },
+    "d1d33a31605ff0c2": {
+      "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+      "factory": "[modules:/zsequenceentity.class].pc_entitytype",
+      "name": "SQ_VS_Start",
+      "parent": "dfebf02800c5c8b5",
+      "properties": {
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d9e496d33e819596",
+            "d13b7b4c8700a102",
+            "d85820745d892078"
+          ]
+        },
+        "m_bCanBeInterrupted": {
+          "type": "bool",
+          "value": false
+        },
+        "m_bFadeOutBeforeEnd": {
+          "type": "bool",
+          "value": true
+        },
+        "m_bLetterbox": {
+          "type": "bool",
+          "value": true
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 13631488
+          }
+        },
+        "m_eLetterBoxAspect": {
+          "type": "ZSequenceEntity.ELetterBoxAspect",
+          "value": "LETTERBOXASPECT_CINEMASCOPE"
+        },
+        "m_letterboxFadeOut": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 1048576
+          }
+        },
+        "m_sequenceOrigin": {
+          "type": "SEntityTemplateReference",
+          "value": "da7df9b0faa9f82d"
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
+    },
     "d1d7c24eff42201c": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
@@ -2608,52 +2658,183 @@
         }
       }
     },
-    "d1d89ab10b1b304e": {
-      "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
-      "factory": "[modules:/zsequenceentity.class].pc_entitytype",
-      "name": "SQ_VS_Start",
-      "parent": "d02926f0c73767cf",
+    "d1da6cbf1f874fd4": {
+      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+      "name": "CurveTrajectoryItem",
+      "parent": "d7672daa98d9dbe5",
       "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d69cac72a1fd109d",
-            "ded31526bdb862d3",
-            "d36a9cb675659974"
-          ]
+        "m_CurveRotX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -84.95754893082909,
+                0,
+                0,
+                3.481170789471804,
+                -5.221756184207706,
+                0,
+                -84.95754893082909
+              ],
+              [
+                1,
+                -86.698134325565,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -86.698134325565
+              ]
+            ]
+          }
         },
-        "m_bCanBeInterrupted": {
-          "type": "bool",
-          "value": false
+        "m_CurveRotY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
         },
-        "m_bFadeOutBeforeEnd": {
-          "type": "bool",
-          "value": true
+        "m_CurveRotZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                180.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                180.0
+              ],
+              [
+                1,
+                180.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                180.0
+              ]
+            ]
+          }
         },
-        "m_bLetterbox": {
-          "type": "bool",
-          "value": true
+        "m_CurveX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                3.4,
+                0,
+                0,
+                1.5999999999999996,
+                -2.3999999999999995,
+                0,
+                3.4
+              ],
+              [
+                1,
+                2.6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2.6
+              ]
+            ]
+          }
+        },
+        "m_CurveZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                1.75,
+                0,
+                0,
+                0.2999999999999998,
+                -0.44999999999999973,
+                0,
+                1.75
+              ],
+              [
+                1,
+                1.6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.6
+              ]
+            ]
+          }
         },
         "m_duration": {
           "type": "ZGameTime",
           "value": {
-            "m_nTicks": 13631488
+            "m_nTicks": 6291456
           }
         },
-        "m_eLetterBoxAspect": {
-          "type": "ZSequenceEntity.ELetterBoxAspect",
-          "value": "LETTERBOXASPECT_CINEMASCOPE"
-        },
-        "m_letterboxFadeOut": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 1048576
-          }
-        },
-        "m_sequenceOrigin": {
-          "type": "SEntityTemplateReference",
-          "value": "d69804426d26f29a"
+        "m_eCoordinateSpace": {
+          "type": "ECoordinateSpace",
+          "value": "CSPACE_SEQUENCE_ORIGIN"
         },
         "m_startTime": {
           "type": "ZGameTime",
@@ -2955,34 +3136,6 @@
         }
       }
     },
-    "d1fe78026de022d7": {
-      "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
-      "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
-      "name": "ActiveCameraItem",
-      "parent": "d5f589264f7a1430",
-      "properties": {
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 13631488
-          }
-        },
-        "m_pCamera": {
-          "type": "SEntityTemplateReference",
-          "value": {
-            "exposedEntity": "CameraEntity01",
-            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "11b420629d3ee72e"
-          }
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
-        }
-      }
-    },
     "d204f7431d4974e8": {
       "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
@@ -3176,11 +3329,49 @@
         }
       }
     },
-    "d238a811ddf7ff66": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 3",
-      "parent": "d5d444a30b45594a"
+    "d2309ca506810178": {
+      "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+      "name": "New start P1",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_bDefaultHeroSpawn": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.7962733082595355,
+              "y": 234.73844902223064,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -84.87043351801003
+            }
+          }
+        },
+        "m_nPlayerId": {
+          "type": "int32",
+          "value": 1
+        },
+        "m_nSetId": {
+          "type": "int32",
+          "value": 12
+        },
+        "m_sId": {
+          "type": "ZGuid",
+          "value": "e6bf732f-1c8b-4e04-9cd3-0971bbf7d2c9"
+        }
+      }
     },
     "d23c029a011da3d4": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
@@ -3239,6 +3430,34 @@
           "type": "ZGameTime",
           "value": {
             "m_nTicks": 0
+          }
+        }
+      }
+    },
+    "d240148f48606105": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "de688ccf7288e5ba",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -84.87043351801003
+            }
           }
         }
       }
@@ -3509,11 +3728,82 @@
         }
       }
     },
+    "d26acd60fe999a74": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New start P1 respawn",
+      "parent": "de688ccf7288e5ba",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.7962733082595355,
+              "y": 234.73844902223064,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -84.87043351801003
+            }
+          }
+        }
+      }
+    },
+    "d26d43e819d209c4": {
+      "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
+      "name": "MorphemeBoneTrack",
+      "parent": "d04bd07d221bc6fe",
+      "properties": {
+        "m_aItems": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        },
+        "m_bRunAIInGaps": {
+          "type": "bool",
+          "value": true
+        },
+        "m_bUpperBody": {
+          "type": "bool",
+          "value": false
+        },
+        "m_entityGroup": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "d04bd07d221bc6fe"
+        },
+        "m_sSlotName": {
+          "type": "ZString",
+          "value": "FullBody"
+        }
+      }
+    },
     "d273be8199398171": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
       "name": "ValueBool_Basic",
       "parent": "db5ab0b5cbfba8e1"
+    },
+    "d2789439456153a3": {
+      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+      "factory": "[modules:/zentity.class].pc_entitytype",
+      "inputCopying": {
+        "SpawnItem": {
+          "In": [
+            "d3b8e7632b31beaa"
+          ]
+        }
+      },
+      "name": "GiveGhostCoins",
+      "parent": "dca856e444361861"
     },
     "d2819259bd51b72d": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
@@ -3619,6 +3909,53 @@
         }
       }
     },
+    "d290149b4cdba883": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "d0fbf67be716a9b0"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "d0fbf67be716a9b0"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_01",
+      "parent": "d6b0af3e7df43c0a",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
     "d291f446d87c04a5": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
       "events": {
@@ -3688,6 +4025,28 @@
       "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
       "name": "SignalFork_Void",
       "parent": "df28e308551e4391"
+    },
+    "d298db50dfcd6688": {
+      "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
+      "name": "MorphemeTrajectoryTrack",
+      "parent": "d04bd07d221bc6fe",
+      "properties": {
+        "m_aItems": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d8f35050d5bf4dbc"
+          ]
+        },
+        "m_bRunAIInGaps": {
+          "type": "bool",
+          "value": true
+        },
+        "m_entityGroup": {
+          "type": "SEntityTemplateReference",
+          "value": "d04bd07d221bc6fe"
+        }
+      }
     },
     "d2a631cb43b3485b": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
@@ -4205,78 +4564,11 @@
       "name": "SignalFork_Void",
       "parent": "d9c36d438fde0c97"
     },
-    "d338b747ceaa7442": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "Gameplay_Start",
-      "parent": "dff5aa5f9387664b"
-    },
     "d34b2e7c79e97b10": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
       "name": "Intro_Start",
       "parent": "d6f1f58b784b5e58"
-    },
-    "d35c95600c8495e2": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "da5b9cc16b569016"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "da5b9cc16b569016"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_01",
-      "parent": "d8b0664d701567ec",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.6318291376082,
-              "y": 279.04083530316393,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
-        }
-      }
-    },
-    "d36a9cb675659974": {
-      "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
-      "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
-      "name": "Agent47_DefaultCameraEntity",
-      "parent": "d1d89ab10b1b304e",
-      "properties": {
-        "m_aItems": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d0570c2398b51a6c"
-          ]
-        }
-      }
     },
     "d37052bd8c742a29": {
       "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
@@ -4699,6 +4991,29 @@
           "value": "FullBody"
         }
       }
+    },
+    "d3b8e7632b31beaa": {
+      "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
+      "events": {
+        "Out01": {
+          "SpawnItem": [
+            "d420aa8d45ea0f77"
+          ]
+        },
+        "Out02": {
+          "SpawnItem": [
+            "d74689fc89451a60"
+          ]
+        },
+        "Out03": {
+          "SpawnItem": [
+            "d93674b7e1481b85"
+          ]
+        }
+      },
+      "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
+      "name": "SignalFork_Void",
+      "parent": "d2789439456153a3"
     },
     "d3b9f325cc89c906": {
       "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
@@ -5405,6 +5720,53 @@
         }
       }
     },
+    "d420aa8d45ea0f77": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "d5689bfdf7597b68"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "d5689bfdf7597b68"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_01",
+      "parent": "d2789439456153a3",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.7962733082595355,
+              "y": 234.73844902223064,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
     "d425187e99ddec54": {
       "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
       "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
@@ -5813,6 +6175,48 @@
         }
       }
     },
+    "d43128c77104e918": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 3",
+      "parent": "d2789439456153a3"
+    },
+    "d44ea585e83c75a3": {
+      "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
+      "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
+      "name": "Agent47_DefaultCameraEntity",
+      "parent": "d6c7ed978246643a",
+      "properties": {
+        "m_aItems": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d910f050e46c8122"
+          ]
+        }
+      }
+    },
+    "d45255a706cd46fb": {
+      "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
+      "name": "MorphemeTrajectoryTrack",
+      "parent": "d13b7b4c8700a102",
+      "properties": {
+        "m_aItems": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d5c19b632d38b211"
+          ]
+        },
+        "m_bRunAIInGaps": {
+          "type": "bool",
+          "value": true
+        },
+        "m_entityGroup": {
+          "type": "SEntityTemplateReference",
+          "value": "d13b7b4c8700a102"
+        }
+      }
+    },
     "d462e1ba446e04f8": {
       "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
@@ -6040,6 +6444,12 @@
           "value": "d7a5e0949b80af0c"
         }
       }
+    },
+    "d485f09b355df965": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "Intro_Start",
+      "parent": "dfebf02800c5c8b5"
     },
     "d48d5535aca4ee29": {
       "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
@@ -6759,53 +7169,6 @@
       "name": "Gameplay_Start",
       "parent": "dc82d9903315ab15"
     },
-    "d5080c261d173318": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "d6d7732a8cd8e2cb"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "d6d7732a8cd8e2cb"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_02",
-      "parent": "d8b0664d701567ec",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.6318291376082,
-              "y": 279.04083530316393,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
-        }
-      }
-    },
     "d50821740cf8e48f": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
@@ -7057,28 +7420,6 @@
       "name": "Intro New start P1",
       "parent": "fffffffffffffffe"
     },
-    "d530f8950a08dc93": {
-      "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
-      "name": "MorphemeTrajectoryTrack",
-      "parent": "ded31526bdb862d3",
-      "properties": {
-        "m_aItems": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "da32cf6fb3ca272c"
-          ]
-        },
-        "m_bRunAIInGaps": {
-          "type": "bool",
-          "value": true
-        },
-        "m_entityGroup": {
-          "type": "SEntityTemplateReference",
-          "value": "ded31526bdb862d3"
-        }
-      }
-    },
     "d535e8ceb48fc8d9": {
       "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
       "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
@@ -7272,192 +7613,6 @@
       "factory": "[modules:/zentity.class].pc_entitytype",
       "name": "Intro New start P1",
       "parent": "fffffffffffffffe"
-    },
-    "d53d1e71415ff924": {
-      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
-      "name": "CurveTrajectoryItem",
-      "parent": "da887844b2f8e9e9",
-      "properties": {
-        "m_CurveRotX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -84.95754893082909,
-                0,
-                0,
-                3.481170789471804,
-                -5.221756184207706,
-                0,
-                -84.95754893082909
-              ],
-              [
-                1,
-                -86.698134325565,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -86.698134325565
-              ]
-            ]
-          }
-        },
-        "m_CurveRotY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                180.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                180.0
-              ],
-              [
-                1,
-                180.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                180.0
-              ]
-            ]
-          }
-        },
-        "m_CurveX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                3.4,
-                0,
-                0,
-                1.5999999999999996,
-                -2.3999999999999995,
-                0,
-                3.4
-              ],
-              [
-                1,
-                2.6,
-                0,
-                0,
-                0,
-                0,
-                0,
-                2.6
-              ]
-            ]
-          }
-        },
-        "m_CurveZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                1.75,
-                0,
-                0,
-                0.2999999999999998,
-                -0.44999999999999973,
-                0,
-                1.75
-              ],
-              [
-                1,
-                1.6,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.6
-              ]
-            ]
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 6291456
-          }
-        },
-        "m_eCoordinateSpace": {
-          "type": "ECoordinateSpace",
-          "value": "CSPACE_SEQUENCE_ORIGIN"
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
-        }
-      }
     },
     "d53f5b9f32c0e7ce": {
       "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
@@ -7676,6 +7831,12 @@
           }
         }
       }
+    },
+    "d5689bfdf7597b68": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 1",
+      "parent": "d2789439456153a3"
     },
     "d56c6dbfb3d5a181": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
@@ -8069,29 +8230,6 @@
         }
       }
     },
-    "d583ff117fa219e1": {
-      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
-      "factory": "[modules:/zentitygroup.class].pc_entitytype",
-      "name": "EntityTrack_ Agent47_Default",
-      "parent": "d7366603f69b6203",
-      "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "dc06f4158306378e",
-            "d0c30c033054358b"
-          ]
-        },
-        "m_targetEntity": {
-          "type": "SEntityTemplateReference",
-          "value": {
-            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "11b420629d3ee72e"
-          }
-        }
-      }
-    },
     "d585e9d03f013c01": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
@@ -8162,6 +8300,188 @@
       "name": "HeroItemAction 2",
       "parent": "d3b78758db488d82"
     },
+    "d5c19b632d38b211": {
+      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+      "name": "CurveTrajectoryItem",
+      "parent": "d45255a706cd46fb",
+      "properties": {
+        "m_CurveRotX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveRotY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveRotZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -84.87043351801003,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -84.87043351801003
+              ],
+              [
+                1,
+                -84.87043351801003,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -84.87043351801003
+              ]
+            ]
+          }
+        },
+        "m_CurveX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -3.6442792415618896,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -3.6442792415618896
+              ],
+              [
+                1,
+                -3.6442792415618896,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -3.6442792415618896
+              ]
+            ]
+          }
+        },
+        "m_CurveY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                236.431640625,
+                0,
+                0,
+                0,
+                0,
+                0,
+                236.431640625
+              ],
+              [
+                1,
+                236.431640625,
+                0,
+                0,
+                0,
+                0,
+                0,
+                236.431640625
+              ]
+            ]
+          }
+        },
+        "m_CurveZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                1.3631997108459473,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.3631997108459473
+              ],
+              [
+                1,
+                1.3631997108459473,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.3631997108459473
+              ]
+            ]
+          }
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 2097152
+          }
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
+    },
     "d5c6801d870988db": {
       "blueprint": "[modules:/zentity.class].pc_entityblueprint",
       "factory": "[modules:/zentity.class].pc_entitytype",
@@ -8202,18 +8522,59 @@
         }
       }
     },
-    "d5d444a30b45594a": {
-      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
-      "factory": "[modules:/zentity.class].pc_entitytype",
-      "inputCopying": {
-        "SpawnItem": {
-          "In": [
-            "dd6c077232b9885a"
+    "d5e071ac97365dec": {
+      "blueprint": "005AEBE4BDFCD1C9",
+      "events": {
+        "OnPlay": {
+          "SetTrue": [
+            "d765f7e6b01931c2"
+          ],
+          "SpawnItem": [
+            "d2789439456153a3"
+          ]
+        },
+        "OnStop": {
+          "SetTrue": [
+            "de64e54902b6a26f"
           ]
         }
       },
-      "name": "GiveGhostCoins",
-      "parent": "d02926f0c73767cf"
+      "factory": "00A6F689FB19B096",
+      "name": "HeroSpawnSeqDir_VS",
+      "parent": "dca856e444361861",
+      "properties": {
+        "m_aSequences": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d6c7ed978246643a"
+          ]
+        },
+        "m_bOriginalCameraDisabled": {
+          "type": "bool",
+          "value": false
+        },
+        "m_fInterpolationTime": {
+          "type": "float32",
+          "value": 8
+        },
+        "m_nPriority": {
+          "type": "uint32",
+          "value": 20
+        },
+        "m_rEnableCondition": {
+          "type": "SEntityTemplateReference",
+          "value": "df86c38170cdea1f"
+        },
+        "m_rSpawner": {
+          "type": "SEntityTemplateReference",
+          "value": "d2309ca506810178"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
     },
     "d5e1b272173fe0a8": {
       "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
@@ -8314,8 +8675,6 @@
             "d3864d75be7b5d48",
             "d6aeb835f7c45f22",
             "d8bae2494560cabb",
-            "d865e1b36e771c06",
-            "d1908b7400e92a59",
             "dbed5d03cdff0c5d",
             "d24b264ef422ce83",
             "d1d809eeb57ed485",
@@ -8328,7 +8687,10 @@
             "dfb389bc148972f7",
             "daf88b822b07a083",
             "d1b5b1e80cea7efc",
-            "df28c39d7c2a4d1d"
+            "df28c39d7c2a4d1d",
+            "da8b81ca48f0b4dc",
+            "d26acd60fe999a74",
+            "d240148f48606105"
           ]
         }
       }
@@ -8338,20 +8700,6 @@
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
       "name": "ValueBool_Basic",
       "parent": "d7ac5f4472ba6882"
-    },
-    "d5f589264f7a1430": {
-      "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
-      "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
-      "name": "Agent47_DefaultCameraEntity",
-      "parent": "d7366603f69b6203",
-      "properties": {
-        "m_aItems": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d1fe78026de022d7"
-          ]
-        }
-      }
     },
     "d5fbc0a523868d4b": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
@@ -8411,53 +8759,6 @@
       "factory": "[modules:/zentity.class].pc_entitytype",
       "name": "Intro New start P0",
       "parent": "fffffffffffffffe"
-    },
-    "d624457ecf8583e7": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "dea2905972e04396"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "dea2905972e04396"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_01",
-      "parent": "d5d444a30b45594a",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.965824127197266,
-              "y": 280.4143981933594,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
-        }
-      }
     },
     "d6247e1443306eb6": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
@@ -9269,78 +9570,11 @@
       "name": "GiveGhostCoins",
       "parent": "db90d3295bf48db7"
     },
-    "d69804426d26f29a": {
-      "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
-      "name": "New start P0",
-      "parent": "fffffffffffffffe",
-      "properties": {
-        "m_bDefaultHeroSpawn": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.965824127197266,
-              "y": 280.4143981933594,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": -92.39855397146695
-            }
-          }
-        },
-        "m_nPlayerId": {
-          "type": "int32",
-          "value": 0
-        },
-        "m_nSetId": {
-          "type": "int32",
-          "value": 7
-        },
-        "m_sId": {
-          "type": "ZGuid",
-          "value": "dc835826-8742-4c98-bc45-22519554118f"
-        }
-      }
-    },
     "d69a167dd0febd8f": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
       "name": "HeroItemAction 1",
       "parent": "d81079718bf2a8aa"
-    },
-    "d69cac72a1fd109d": {
-      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
-      "factory": "[modules:/zentitygroup.class].pc_entitytype",
-      "name": "EntityTrack_ Camera_temp",
-      "parent": "d1d89ab10b1b304e",
-      "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d8b7282a6604f431"
-          ]
-        },
-        "m_targetEntity": {
-          "type": "SEntityTemplateReference",
-          "value": {
-            "exposedEntity": "CameraEntity01",
-            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "11b420629d3ee72e"
-          }
-        }
-      }
     },
     "d69d06506a8c8292": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
@@ -9480,6 +9714,19 @@
         }
       }
     },
+    "d6b0af3e7df43c0a": {
+      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+      "factory": "[modules:/zentity.class].pc_entitytype",
+      "inputCopying": {
+        "SpawnItem": {
+          "In": [
+            "d0905c8e92e0e03d"
+          ]
+        }
+      },
+      "name": "GiveGhostCoins",
+      "parent": "dfebf02800c5c8b5"
+    },
     "d6b849a18860a4c5": {
       "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
@@ -9575,6 +9822,67 @@
         ]
       }
     },
+    "d6c3c1f8775bb430": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "ValueBool_Basic",
+      "parent": "dfebf02800c5c8b5"
+    },
+    "d6c7ed978246643a": {
+      "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
+      "factory": "[modules:/zsequenceentity.class].pc_entitytype",
+      "name": "SQ_VS_Start",
+      "parent": "dca856e444361861",
+      "properties": {
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "ded8dcaa5a4597ee",
+            "d04bd07d221bc6fe",
+            "d44ea585e83c75a3"
+          ]
+        },
+        "m_bCanBeInterrupted": {
+          "type": "bool",
+          "value": false
+        },
+        "m_bFadeOutBeforeEnd": {
+          "type": "bool",
+          "value": true
+        },
+        "m_bLetterbox": {
+          "type": "bool",
+          "value": true
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 13631488
+          }
+        },
+        "m_eLetterBoxAspect": {
+          "type": "ZSequenceEntity.ELetterBoxAspect",
+          "value": "LETTERBOXASPECT_CINEMASCOPE"
+        },
+        "m_letterboxFadeOut": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 1048576
+          }
+        },
+        "m_sequenceOrigin": {
+          "type": "SEntityTemplateReference",
+          "value": "d2309ca506810178"
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
+    },
     "d6cbf73518bcea8a": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
       "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
@@ -9602,12 +9910,6 @@
           }
         }
       }
-    },
-    "d6d7732a8cd8e2cb": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 2",
-      "parent": "d8b0664d701567ec"
     },
     "d6dd9e42206c3bd3": {
       "blueprint": "[modules:/zentity.class].pc_entityblueprint",
@@ -10341,73 +10643,6 @@
         }
       }
     },
-    "d72911175e38d710": {
-      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
-      "factory": "[modules:/zentitygroup.class].pc_entitytype",
-      "name": "EntityTrack_ Camera_temp",
-      "parent": "d7366603f69b6203",
-      "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "da887844b2f8e9e9"
-          ]
-        },
-        "m_targetEntity": {
-          "type": "SEntityTemplateReference",
-          "value": {
-            "exposedEntity": "CameraEntity01",
-            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "11b420629d3ee72e"
-          }
-        }
-      }
-    },
-    "d72ccf7e6ea10b59": {
-      "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
-      "name": "New start P1",
-      "parent": "fffffffffffffffe",
-      "properties": {
-        "m_bDefaultHeroSpawn": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.6318291376082,
-              "y": 279.04083530316393,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": -87.1286283752003
-            }
-          }
-        },
-        "m_nPlayerId": {
-          "type": "int32",
-          "value": 1
-        },
-        "m_nSetId": {
-          "type": "int32",
-          "value": 7
-        },
-        "m_sId": {
-          "type": "ZGuid",
-          "value": "2fdcba1e-ab23-4a97-a8a7-966469ad91a8"
-        }
-      }
-    },
     "d7361643e9e89e92": {
       "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
       "events": {
@@ -10430,61 +10665,6 @@
       "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
       "name": "SignalFork_Void",
       "parent": "d4688cf4b6d684f6"
-    },
-    "d7366603f69b6203": {
-      "blueprint": "[modules:/zsequenceentity.class].pc_entityblueprint",
-      "factory": "[modules:/zsequenceentity.class].pc_entitytype",
-      "name": "SQ_VS_Start",
-      "parent": "dff5aa5f9387664b",
-      "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d72911175e38d710",
-            "d583ff117fa219e1",
-            "d5f589264f7a1430"
-          ]
-        },
-        "m_bCanBeInterrupted": {
-          "type": "bool",
-          "value": false
-        },
-        "m_bFadeOutBeforeEnd": {
-          "type": "bool",
-          "value": true
-        },
-        "m_bLetterbox": {
-          "type": "bool",
-          "value": true
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 13631488
-          }
-        },
-        "m_eLetterBoxAspect": {
-          "type": "ZSequenceEntity.ELetterBoxAspect",
-          "value": "LETTERBOXASPECT_CINEMASCOPE"
-        },
-        "m_letterboxFadeOut": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 1048576
-          }
-        },
-        "m_sequenceOrigin": {
-          "type": "SEntityTemplateReference",
-          "value": "d72ccf7e6ea10b59"
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
-        }
-      }
     },
     "d7367070098cc677": {
       "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
@@ -10620,37 +10800,6 @@
         }
       }
     },
-    "d73ee442358dbba1": {
-      "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
-      "name": "TrajectoryResourceItem",
-      "parent": "d8b7282a6604f431",
-      "properties": {
-        "m_animationResourceID": {
-          "type": "ZRuntimeResourceID",
-          "value": {
-            "flag": "5F",
-            "resource": "00FB00058D4D979C"
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 7340032
-          }
-        },
-        "m_eCoordinateSpace": {
-          "type": "ECoordinateSpace",
-          "value": "CSPACE_SEQUENCE_ORIGIN"
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 6291456
-          }
-        }
-      }
-    },
     "d744629c56f8ece2": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
       "events": {
@@ -10684,6 +10833,53 @@
               "x": -93.93228912353516,
               "y": 264.7406921386719,
               "z": 1.563281536102295
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
+    "d74689fc89451a60": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "dacd697903a75bac"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "dacd697903a75bac"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_02",
+      "parent": "d2789439456153a3",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.7962733082595355,
+              "y": 234.73844902223064,
+              "z": 1.3631997108459473
             },
             "rotation": {
               "x": 0,
@@ -10805,6 +11001,37 @@
           "postInit": true,
           "type": "SEntityTemplateReference",
           "value": "df90ced3a4cc97a6"
+        }
+      }
+    },
+    "d765f7e6b01931c2": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "Intro_Start",
+      "parent": "dca856e444361861"
+    },
+    "d7672daa98d9dbe5": {
+      "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+      "factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+      "name": "TrajectoryTrack",
+      "parent": "d9e496d33e819596",
+      "properties": {
+        "m_aItems": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d1da6cbf1f874fd4",
+            "dba93380cf782b01"
+          ]
+        },
+        "m_bRestoreValueAfterEnd": {
+          "type": "bool",
+          "value": false
+        },
+        "m_entityGroup": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "d9e496d33e819596"
         }
       }
     },
@@ -11047,12 +11274,6 @@
           ]
         }
       }
-    },
-    "d788f0a4316e5bb1": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 2",
-      "parent": "d5d444a30b45594a"
     },
     "d789f17e91977d28": {
       "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
@@ -12578,37 +12799,6 @@
         }
       }
     },
-    "d82e358180e0bf08": {
-      "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
-      "name": "TrajectoryResourceItem",
-      "parent": "da887844b2f8e9e9",
-      "properties": {
-        "m_animationResourceID": {
-          "type": "ZRuntimeResourceID",
-          "value": {
-            "flag": "5F",
-            "resource": "003053B120D24A7C"
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 7340032
-          }
-        },
-        "m_eCoordinateSpace": {
-          "type": "ECoordinateSpace",
-          "value": "CSPACE_SEQUENCE_ORIGIN"
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 6291456
-          }
-        }
-      }
-    },
     "d82e7b08978654bd": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
       "factory": "[modules:/zentitygroup.class].pc_entitytype",
@@ -12686,6 +12876,36 @@
         }
       }
     },
+    "d84c50a6299a4dd3": {
+      "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
+      "name": "MorphemeBoneTrack",
+      "parent": "d13b7b4c8700a102",
+      "properties": {
+        "m_aItems": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": []
+        },
+        "m_bRunAIInGaps": {
+          "type": "bool",
+          "value": true
+        },
+        "m_bUpperBody": {
+          "type": "bool",
+          "value": false
+        },
+        "m_entityGroup": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "d13b7b4c8700a102"
+        },
+        "m_sSlotName": {
+          "type": "ZString",
+          "value": "FullBody"
+        }
+      }
+    },
     "d84c8fb146fe373f": {
       "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
       "events": {
@@ -12714,6 +12934,20 @@
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
       "name": "HeroItemAction 1",
       "parent": "d212940405a8d632"
+    },
+    "d85820745d892078": {
+      "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
+      "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
+      "name": "Agent47_DefaultCameraEntity",
+      "parent": "d1d33a31605ff0c2",
+      "properties": {
+        "m_aItems": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d024e8573de6f44d"
+          ]
+        }
+      }
     },
     "d85985903ea07455": {
       "blueprint": "005AEBE4BDFCD1C9",
@@ -12781,34 +13015,6 @@
       },
       "name": "GiveGhostCoins",
       "parent": "ded564ff530e4e6f"
-    },
-    "d865e1b36e771c06": {
-      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
-      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
-      "name": "New start P0 respawn",
-      "parent": "de688ccf7288e5ba",
-      "properties": {
-        "m_eidParent": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.965824127197266,
-              "y": 280.4143981933594,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0.0,
-              "y": 0.0,
-              "z": -92.39855397146695
-            }
-          }
-        }
-      }
     },
     "d868d6703075e75f": {
       "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
@@ -13261,91 +13467,6 @@
         }
       }
     },
-    "d8b0664d701567ec": {
-      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
-      "factory": "[modules:/zentity.class].pc_entitytype",
-      "inputCopying": {
-        "SpawnItem": {
-          "In": [
-            "db06186cb0278ceb"
-          ]
-        }
-      },
-      "name": "GiveGhostCoins",
-      "parent": "dff5aa5f9387664b"
-    },
-    "d8b7282a6604f431": {
-      "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
-      "factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
-      "name": "TrajectoryTrack",
-      "parent": "d69cac72a1fd109d",
-      "properties": {
-        "m_aItems": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d9a8bb63773042b7",
-            "d73ee442358dbba1"
-          ]
-        },
-        "m_bRestoreValueAfterEnd": {
-          "type": "bool",
-          "value": false
-        },
-        "m_entityGroup": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "d69cac72a1fd109d"
-        }
-      }
-    },
-    "d8ba195d9f869236": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "d238a811ddf7ff66"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "d238a811ddf7ff66"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_03",
-      "parent": "d5d444a30b45594a",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.965824127197266,
-              "y": 280.4143981933594,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
-        }
-      }
-    },
     "d8bae2494560cabb": {
       "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
       "factory": "[modules:/zcompositeentity.class].pc_entitytype",
@@ -13552,6 +13673,188 @@
         }
       }
     },
+    "d8f35050d5bf4dbc": {
+      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+      "name": "CurveTrajectoryItem",
+      "parent": "d298db50dfcd6688",
+      "properties": {
+        "m_CurveRotX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveRotY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveRotZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -84.87043351801003,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -84.87043351801003
+              ],
+              [
+                1,
+                -84.87043351801003,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -84.87043351801003
+              ]
+            ]
+          }
+        },
+        "m_CurveX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -3.7962733082595355,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -3.7962733082595355
+              ],
+              [
+                1,
+                -3.7962733082595355,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -3.7962733082595355
+              ]
+            ]
+          }
+        },
+        "m_CurveY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                234.73844902223064,
+                0,
+                0,
+                0,
+                0,
+                0,
+                234.73844902223064
+              ],
+              [
+                1,
+                234.73844902223064,
+                0,
+                0,
+                0,
+                0,
+                0,
+                234.73844902223064
+              ]
+            ]
+          }
+        },
+        "m_CurveZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                1.3631997108459473,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.3631997108459473
+              ],
+              [
+                1,
+                1.3631997108459473,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.3631997108459473
+              ]
+            ]
+          }
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 2097152
+          }
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
+    },
     "d8f399d73c6beead": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
@@ -13605,41 +13908,36 @@
         }
       }
     },
-    "d8f6da854732eb66": {
-      "blueprint": "[modules:/zmorphemebonetrack.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemebonetrack.class].pc_entitytype",
-      "name": "MorphemeBoneTrack",
-      "parent": "ded31526bdb862d3",
+    "d9036cc4ef4773c0": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 3",
+      "parent": "d07a83c61a8f805b"
+    },
+    "d9052afb9c1b199c": {
+      "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
+      "factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
+      "name": "TrajectoryTrack",
+      "parent": "ded8dcaa5a4597ee",
       "properties": {
         "m_aItems": {
           "postInit": true,
           "type": "TArray<SEntityTemplateReference>",
-          "value": []
+          "value": [
+            "dcd457149826350f",
+            "d0b10b5600e7c6d2"
+          ]
         },
-        "m_bRunAIInGaps": {
-          "type": "bool",
-          "value": true
-        },
-        "m_bUpperBody": {
+        "m_bRestoreValueAfterEnd": {
           "type": "bool",
           "value": false
         },
         "m_entityGroup": {
           "postInit": true,
           "type": "SEntityTemplateReference",
-          "value": "ded31526bdb862d3"
-        },
-        "m_sSlotName": {
-          "type": "ZString",
-          "value": "FullBody"
+          "value": "ded8dcaa5a4597ee"
         }
       }
-    },
-    "d9036cc4ef4773c0": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 3",
-      "parent": "d07a83c61a8f805b"
     },
     "d90aa64ed0105bd5": {
       "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
@@ -13874,6 +14172,34 @@
         }
       }
     },
+    "d910f050e46c8122": {
+      "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
+      "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
+      "name": "ActiveCameraItem",
+      "parent": "d44ea585e83c75a3",
+      "properties": {
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 13631488
+          }
+        },
+        "m_pCamera": {
+          "type": "SEntityTemplateReference",
+          "value": {
+            "exposedEntity": "CameraEntity01",
+            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+            "ref": "11b420629d3ee72e"
+          }
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
+        }
+      }
+    },
     "d91917ba80c2f8bd": {
       "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
       "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
@@ -14029,6 +14355,53 @@
               "x": 2.315327525200579,
               "y": 83.56627457663939,
               "z": 2.4158992767333984
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
+    "d93674b7e1481b85": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "d43128c77104e918"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "d43128c77104e918"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_03",
+      "parent": "d2789439456153a3",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.7962733082595355,
+              "y": 234.73844902223064,
+              "z": 1.3631997108459473
             },
             "rotation": {
               "x": 0,
@@ -14294,12 +14667,6 @@
         }
       }
     },
-    "d987f7c08836b119": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "Gameplay_Start",
-      "parent": "d02926f0c73767cf"
-    },
     "d99141edcb46dc71": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
       "factory": "[modules:/zentitygroup.class].pc_entitytype",
@@ -14328,246 +14695,6 @@
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
       "name": "Intro_Start",
       "parent": "d54a9ec041bf5649"
-    },
-    "d99b029e1c3cf7de": {
-      "blueprint": "005AEBE4BDFCD1C9",
-      "events": {
-        "OnPlay": {
-          "SetTrue": [
-            "de886e10cee4c5e7"
-          ],
-          "SpawnItem": [
-            "d5d444a30b45594a"
-          ]
-        },
-        "OnStop": {
-          "SetTrue": [
-            "d987f7c08836b119"
-          ]
-        }
-      },
-      "factory": "00A6F689FB19B096",
-      "name": "HeroSpawnSeqDir_VS",
-      "parent": "d02926f0c73767cf",
-      "properties": {
-        "m_aSequences": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d1d89ab10b1b304e"
-          ]
-        },
-        "m_bOriginalCameraDisabled": {
-          "type": "bool",
-          "value": false
-        },
-        "m_fInterpolationTime": {
-          "type": "float32",
-          "value": 8
-        },
-        "m_nPriority": {
-          "type": "uint32",
-          "value": 20
-        },
-        "m_rEnableCondition": {
-          "type": "SEntityTemplateReference",
-          "value": "df64a79378fbb20a"
-        },
-        "m_rSpawner": {
-          "type": "SEntityTemplateReference",
-          "value": "d69804426d26f29a"
-        }
-      },
-      "subsets": {
-        "AudioEmitters": [
-          "fffffffffffffffe"
-        ]
-      }
-    },
-    "d9a8bb63773042b7": {
-      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
-      "name": "CurveTrajectoryItem",
-      "parent": "d8b7282a6604f431",
-      "properties": {
-        "m_CurveRotX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -84.95754893082909,
-                0,
-                0,
-                3.481170789471804,
-                -5.221756184207706,
-                0,
-                -84.95754893082909
-              ],
-              [
-                1,
-                -86.698134325565,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -86.698134325565
-              ]
-            ]
-          }
-        },
-        "m_CurveRotY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                180.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                180.0
-              ],
-              [
-                1,
-                180.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                180.0
-              ]
-            ]
-          }
-        },
-        "m_CurveX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                3.4,
-                0,
-                0,
-                1.5999999999999996,
-                -2.3999999999999995,
-                0,
-                3.4
-              ],
-              [
-                1,
-                2.6,
-                0,
-                0,
-                0,
-                0,
-                0,
-                2.6
-              ]
-            ]
-          }
-        },
-        "m_CurveZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                1.75,
-                0,
-                0,
-                0.2999999999999998,
-                -0.44999999999999973,
-                0,
-                1.75
-              ],
-              [
-                1,
-                1.6,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.6
-              ]
-            ]
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 6291456
-          }
-        },
-        "m_eCoordinateSpace": {
-          "type": "ECoordinateSpace",
-          "value": "CSPACE_SEQUENCE_ORIGIN"
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
-        }
-      }
     },
     "d9aebcd11e6f3277": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
@@ -14846,6 +14973,60 @@
       "name": "HeroItemAction 1",
       "parent": "d3dd223cb03e56aa"
     },
+    "d9e093a178f726be": {
+      "blueprint": "005AEBE4BDFCD1C9",
+      "events": {
+        "OnPlay": {
+          "SetTrue": [
+            "d485f09b355df965"
+          ],
+          "SpawnItem": [
+            "d6b0af3e7df43c0a"
+          ]
+        },
+        "OnStop": {
+          "SetTrue": [
+            "d18f1e18a5c2dcc9"
+          ]
+        }
+      },
+      "factory": "00A6F689FB19B096",
+      "name": "HeroSpawnSeqDir_VS",
+      "parent": "dfebf02800c5c8b5",
+      "properties": {
+        "m_aSequences": {
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d1d33a31605ff0c2"
+          ]
+        },
+        "m_bOriginalCameraDisabled": {
+          "type": "bool",
+          "value": false
+        },
+        "m_fInterpolationTime": {
+          "type": "float32",
+          "value": 8
+        },
+        "m_nPriority": {
+          "type": "uint32",
+          "value": 20
+        },
+        "m_rEnableCondition": {
+          "type": "SEntityTemplateReference",
+          "value": "d6c3c1f8775bb430"
+        },
+        "m_rSpawner": {
+          "type": "SEntityTemplateReference",
+          "value": "da7df9b0faa9f82d"
+        }
+      },
+      "subsets": {
+        "AudioEmitters": [
+          "fffffffffffffffe"
+        ]
+      }
+    },
     "d9e30f3cfd7f6135": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
       "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
@@ -14870,6 +15051,29 @@
           "type": "ZGameTime",
           "value": {
             "m_nTicks": 0
+          }
+        }
+      }
+    },
+    "d9e496d33e819596": {
+      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+      "factory": "[modules:/zentitygroup.class].pc_entitytype",
+      "name": "EntityTrack_ Camera_temp",
+      "parent": "d1d33a31605ff0c2",
+      "properties": {
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d7672daa98d9dbe5"
+          ]
+        },
+        "m_targetEntity": {
+          "type": "SEntityTemplateReference",
+          "value": {
+            "exposedEntity": "CameraEntity01",
+            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+            "ref": "11b420629d3ee72e"
           }
         }
       }
@@ -15109,188 +15313,6 @@
         }
       }
     },
-    "da32cf6fb3ca272c": {
-      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
-      "name": "CurveTrajectoryItem",
-      "parent": "d530f8950a08dc93",
-      "properties": {
-        "m_CurveRotX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -92.39855397146695,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -92.39855397146695
-              ],
-              [
-                1,
-                -92.39855397146695,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -92.39855397146695
-              ]
-            ]
-          }
-        },
-        "m_CurveX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -41.965824127197266,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -41.965824127197266
-              ],
-              [
-                1,
-                -41.965824127197266,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -41.965824127197266
-              ]
-            ]
-          }
-        },
-        "m_CurveY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                280.4143981933594,
-                0,
-                0,
-                0,
-                0,
-                0,
-                280.4143981933594
-              ],
-              [
-                1,
-                280.4143981933594,
-                0,
-                0,
-                0,
-                0,
-                0,
-                280.4143981933594
-              ]
-            ]
-          }
-        },
-        "m_CurveZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                1.0549917221069336,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.0549917221069336
-              ],
-              [
-                1,
-                1.0549917221069336,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.0549917221069336
-              ]
-            ]
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 2097152
-          }
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
-        }
-      }
-    },
     "da4425a948c96d2d": {
       "blueprint": "[modules:/zrenderdestinationtrack.class].pc_entityblueprint",
       "factory": "[modules:/zrenderdestinationtrack.class].pc_entitytype",
@@ -15438,11 +15460,11 @@
       "name": "Intro_Start",
       "parent": "d66dbd579ec6323c"
     },
-    "da5b9cc16b569016": {
+    "da5c231c34607a51": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 1",
-      "parent": "d8b0664d701567ec"
+      "name": "HeroItemAction 2",
+      "parent": "d6b0af3e7df43c0a"
     },
     "da6095ba8f014634": {
       "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
@@ -15868,6 +15890,50 @@
       "name": "SignalFork_Void",
       "parent": "d3dd223cb03e56aa"
     },
+    "da7df9b0faa9f82d": {
+      "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
+      "name": "New start P0",
+      "parent": "fffffffffffffffe",
+      "properties": {
+        "m_bDefaultHeroSpawn": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -84.87043351801003
+            }
+          }
+        },
+        "m_nPlayerId": {
+          "type": "int32",
+          "value": 0
+        },
+        "m_nSetId": {
+          "type": "int32",
+          "value": 12
+        },
+        "m_sId": {
+          "type": "ZGuid",
+          "value": "2ad5870e-15ee-4117-996e-d34b71cee197"
+        }
+      }
+    },
     "da802e4ab9fbbfdd": {
       "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
@@ -15918,31 +15984,6 @@
       "name": "HeroItemAction 1",
       "parent": "db0090e9ccdcee81"
     },
-    "da887844b2f8e9e9": {
-      "blueprint": "[modules:/ztrajectorytrack.class].pc_entityblueprint",
-      "factory": "[modules:/ztrajectorytrack.class].pc_entitytype",
-      "name": "TrajectoryTrack",
-      "parent": "d72911175e38d710",
-      "properties": {
-        "m_aItems": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d53d1e71415ff924",
-            "d82e358180e0bf08"
-          ]
-        },
-        "m_bRestoreValueAfterEnd": {
-          "type": "bool",
-          "value": false
-        },
-        "m_entityGroup": {
-          "postInit": true,
-          "type": "SEntityTemplateReference",
-          "value": "d72911175e38d710"
-        }
-      }
-    },
     "da8b2d06de8f1d2f": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
       "events": {
@@ -15987,6 +16028,34 @@
         "m_rMainItemKey": {
           "type": "SEntityTemplateReference",
           "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
+    "da8b81ca48f0b4dc": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New start P0 respawn",
+      "parent": "de688ccf7288e5ba",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -84.87043351801003
+            }
+          }
         }
       }
     },
@@ -16199,6 +16268,12 @@
           "value": "d7a5e0949b80af0c"
         }
       }
+    },
+    "dacd697903a75bac": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 2",
+      "parent": "d2789439456153a3"
     },
     "dacdc82d029a3240": {
       "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
@@ -16637,53 +16712,6 @@
         }
       }
     },
-    "daed7caac572e90e": {
-      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
-      "events": {
-        "Item": {
-          "SetItem": [
-            "d1a24114bf7b3469"
-          ]
-        },
-        "ItemReady": {
-          "PickupIntoPocket": [
-            "d1a24114bf7b3469"
-          ]
-        }
-      },
-      "factory": "[modules:/zitemspawner.class].pc_entitytype",
-      "name": "ItemSpawner_GhostCoin_03",
-      "parent": "d8b0664d701567ec",
-      "properties": {
-        "m_bSpawnOnStart": {
-          "type": "bool",
-          "value": false
-        },
-        "m_eidParent": {
-          "type": "SEntityTemplateReference",
-          "value": "fffffffffffffffe"
-        },
-        "m_mTransform": {
-          "type": "SMatrix43",
-          "value": {
-            "position": {
-              "x": -41.6318291376082,
-              "y": 279.04083530316393,
-              "z": 1.0549917221069336
-            },
-            "rotation": {
-              "x": 0,
-              "y": 0,
-              "z": 0
-            }
-          }
-        },
-        "m_rMainItemKey": {
-          "type": "SEntityTemplateReference",
-          "value": "d7a5e0949b80af0c"
-        }
-      }
-    },
     "daf83e9af1c296fc": {
       "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
       "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
@@ -16771,29 +16799,6 @@
       },
       "name": "GiveGhostCoins",
       "parent": "d4df254943916d0f"
-    },
-    "db06186cb0278ceb": {
-      "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
-      "events": {
-        "Out01": {
-          "SpawnItem": [
-            "d35c95600c8495e2"
-          ]
-        },
-        "Out02": {
-          "SpawnItem": [
-            "d5080c261d173318"
-          ]
-        },
-        "Out03": {
-          "SpawnItem": [
-            "daed7caac572e90e"
-          ]
-        }
-      },
-      "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
-      "name": "SignalFork_Void",
-      "parent": "d8b0664d701567ec"
     },
     "db06b903b9440024": {
       "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
@@ -17286,6 +17291,37 @@
         "m_entityGroup": {
           "type": "SEntityTemplateReference",
           "value": "d0b71f694674496f"
+        }
+      }
+    },
+    "dba93380cf782b01": {
+      "blueprint": "[modules:/zmorphemetrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zmorphemetrajectorysource.class].pc_entitytype",
+      "name": "TrajectoryResourceItem",
+      "parent": "d7672daa98d9dbe5",
+      "properties": {
+        "m_animationResourceID": {
+          "type": "ZRuntimeResourceID",
+          "value": {
+            "flag": "5F",
+            "resource": "00FB00058D4D979C"
+          }
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 7340032
+          }
+        },
+        "m_eCoordinateSpace": {
+          "type": "ECoordinateSpace",
+          "value": "CSPACE_SEQUENCE_ORIGIN"
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 6291456
+          }
         }
       }
     },
@@ -17822,28 +17858,6 @@
         }
       }
     },
-    "dc06f4158306378e": {
-      "blueprint": "[modules:/zmorphemetrajectorytrack.class].pc_entityblueprint",
-      "factory": "[modules:/zmorphemetrajectorytrack.class].pc_entitytype",
-      "name": "MorphemeTrajectoryTrack",
-      "parent": "d583ff117fa219e1",
-      "properties": {
-        "m_aItems": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "de8c87e5d111d43b"
-          ]
-        },
-        "m_bRunAIInGaps": {
-          "type": "bool",
-          "value": true
-        },
-        "m_entityGroup": {
-          "type": "SEntityTemplateReference",
-          "value": "d583ff117fa219e1"
-        }
-      }
-    },
     "dc0b32fa926335aa": {
       "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
       "factory": "[modules:/zcompositeentity.class].pc_entitytype",
@@ -18286,6 +18300,12 @@
       "name": "SignalFork_Void",
       "parent": "daa354c48963ee1f"
     },
+    "dca856e444361861": {
+      "blueprint": "[modules:/zentity.class].pc_entityblueprint",
+      "factory": "[modules:/zentity.class].pc_entitytype",
+      "name": "Intro New start P1",
+      "parent": "fffffffffffffffe"
+    },
     "dcad418d135121a7": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
       "factory": "[modules:/zsingleactivecamerasource.class].pc_entitytype",
@@ -18720,6 +18740,192 @@
         "m_rMainItemKey": {
           "type": "SEntityTemplateReference",
           "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
+    "dcd457149826350f": {
+      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
+      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
+      "name": "CurveTrajectoryItem",
+      "parent": "d9052afb9c1b199c",
+      "properties": {
+        "m_CurveRotX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                -84.95754893082909,
+                0,
+                0,
+                3.481170789471804,
+                -5.221756184207706,
+                0,
+                -84.95754893082909
+              ],
+              [
+                1,
+                -86.698134325565,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -86.698134325565
+              ]
+            ]
+          }
+        },
+        "m_CurveRotY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveRotZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                180.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                180.0
+              ],
+              [
+                1,
+                180.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                180.0
+              ]
+            ]
+          }
+        },
+        "m_CurveX": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ],
+              [
+                1,
+                0.0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "m_CurveY": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                3.4,
+                0,
+                0,
+                1.5999999999999996,
+                -2.3999999999999995,
+                0,
+                3.4
+              ],
+              [
+                1,
+                2.6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                2.6
+              ]
+            ]
+          }
+        },
+        "m_CurveZ": {
+          "type": "ZCurve",
+          "value": {
+            "data": [
+              [
+                0,
+                1.75,
+                0,
+                0,
+                0.2999999999999998,
+                -0.44999999999999973,
+                0,
+                1.75
+              ],
+              [
+                1,
+                1.6,
+                0,
+                0,
+                0,
+                0,
+                0,
+                1.6
+              ]
+            ]
+          }
+        },
+        "m_duration": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 6291456
+          }
+        },
+        "m_eCoordinateSpace": {
+          "type": "ECoordinateSpace",
+          "value": "CSPACE_SEQUENCE_ORIGIN"
+        },
+        "m_startTime": {
+          "type": "ZGameTime",
+          "value": {
+            "m_nTicks": 0
+          }
         }
       }
     },
@@ -20389,29 +20595,6 @@
         }
       }
     },
-    "dd6c077232b9885a": {
-      "blueprint": "[modules:/zsignalforkentity_void.class].pc_entityblueprint",
-      "events": {
-        "Out01": {
-          "SpawnItem": [
-            "d624457ecf8583e7"
-          ]
-        },
-        "Out02": {
-          "SpawnItem": [
-            "d11500e17e4b92c9"
-          ]
-        },
-        "Out03": {
-          "SpawnItem": [
-            "d8ba195d9f869236"
-          ]
-        }
-      },
-      "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
-      "name": "SignalFork_Void",
-      "parent": "d5d444a30b45594a"
-    },
     "dd8dcf7ce7de3a74": {
       "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
       "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
@@ -21068,66 +21251,6 @@
         }
       }
     },
-    "de152a23c808b868": {
-      "blueprint": "005AEBE4BDFCD1C9",
-      "events": {
-        "OnPlay": {
-          "SetTrue": [
-            "df91d00d074012c9"
-          ],
-          "SpawnItem": [
-            "d8b0664d701567ec"
-          ]
-        },
-        "OnStop": {
-          "SetTrue": [
-            "d338b747ceaa7442"
-          ]
-        }
-      },
-      "factory": "00A6F689FB19B096",
-      "name": "HeroSpawnSeqDir_VS",
-      "parent": "dff5aa5f9387664b",
-      "properties": {
-        "m_aSequences": {
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d7366603f69b6203"
-          ]
-        },
-        "m_bOriginalCameraDisabled": {
-          "type": "bool",
-          "value": false
-        },
-        "m_fInterpolationTime": {
-          "type": "float32",
-          "value": 8
-        },
-        "m_nPriority": {
-          "type": "uint32",
-          "value": 20
-        },
-        "m_rEnableCondition": {
-          "type": "SEntityTemplateReference",
-          "value": "de1f1c2a5a95796c"
-        },
-        "m_rSpawner": {
-          "type": "SEntityTemplateReference",
-          "value": "d72ccf7e6ea10b59"
-        }
-      },
-      "subsets": {
-        "AudioEmitters": [
-          "fffffffffffffffe"
-        ]
-      }
-    },
-    "de1f1c2a5a95796c": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "ValueBool_Basic",
-      "parent": "dff5aa5f9387664b"
-    },
     "de2513aca8f146c4": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
@@ -21316,6 +21439,53 @@
         }
       }
     },
+    "de52e734e3b7a75d": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "df4db3e22230faae"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "df4db3e22230faae"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_03",
+      "parent": "d6b0af3e7df43c0a",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
+    },
     "de5bd426b50d5f4c": {
       "blueprint": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/levelflow.template?/herospawn.entitytemplate].pc_entitytype",
@@ -21359,6 +21529,12 @@
           "value": "d49b5dda-735f-49f0-8d98-aeb285cf02f7"
         }
       }
+    },
+    "de64e54902b6a26f": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "Gameplay_Start",
+      "parent": "dca856e444361861"
     },
     "de6519f6746b99b2": {
       "blueprint": "[modules:/zentity.class].pc_entityblueprint",
@@ -21538,194 +21714,6 @@
         "m_rMainItemKey": {
           "type": "SEntityTemplateReference",
           "value": "d7a5e0949b80af0c"
-        }
-      }
-    },
-    "de886e10cee4c5e7": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "Intro_Start",
-      "parent": "d02926f0c73767cf"
-    },
-    "de8c87e5d111d43b": {
-      "blueprint": "[modules:/zeulerangletrajectorysource.class].pc_entityblueprint",
-      "factory": "[modules:/zeulerangletrajectorysource.class].pc_entitytype",
-      "name": "CurveTrajectoryItem",
-      "parent": "dc06f4158306378e",
-      "properties": {
-        "m_CurveRotX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ],
-              [
-                1,
-                0.0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0.0
-              ]
-            ]
-          }
-        },
-        "m_CurveRotZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -87.1286283752003,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -87.1286283752003
-              ],
-              [
-                1,
-                -87.1286283752003,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -87.1286283752003
-              ]
-            ]
-          }
-        },
-        "m_CurveX": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                -41.6318291376082,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -41.6318291376082
-              ],
-              [
-                1,
-                -41.6318291376082,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -41.6318291376082
-              ]
-            ]
-          }
-        },
-        "m_CurveY": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                279.04083530316393,
-                0,
-                0,
-                0,
-                0,
-                0,
-                279.04083530316393
-              ],
-              [
-                1,
-                279.04083530316393,
-                0,
-                0,
-                0,
-                0,
-                0,
-                279.04083530316393
-              ]
-            ]
-          }
-        },
-        "m_CurveZ": {
-          "type": "ZCurve",
-          "value": {
-            "data": [
-              [
-                0,
-                1.0549917221069336,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.0549917221069336
-              ],
-              [
-                1,
-                1.0549917221069336,
-                0,
-                0,
-                0,
-                0,
-                0,
-                1.0549917221069336
-              ]
-            ]
-          }
-        },
-        "m_duration": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 2097152
-          }
-        },
-        "m_startTime": {
-          "type": "ZGameTime",
-          "value": {
-            "m_nTicks": 0
-          }
         }
       }
     },
@@ -21937,12 +21925,6 @@
       "factory": "[modules:/zsignalforkentity_void.class].pc_entitytype",
       "name": "SignalFork_Void",
       "parent": "d64f2368c052189c"
-    },
-    "dea2905972e04396": {
-      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
-      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
-      "name": "HeroItemAction 1",
-      "parent": "d5d444a30b45594a"
     },
     "dea83077d4a534da": {
       "blueprint": "[modules:/zsingleactivecamerasource.class].pc_entityblueprint",
@@ -22203,34 +22185,34 @@
       "name": "Intro_Start",
       "parent": "d2ba714203edfe6f"
     },
-    "ded31526bdb862d3": {
-      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
-      "factory": "[modules:/zentitygroup.class].pc_entitytype",
-      "name": "EntityTrack_ Agent47_Default",
-      "parent": "d1d89ab10b1b304e",
-      "properties": {
-        "m_aTracksAndGroups": {
-          "postInit": true,
-          "type": "TArray<SEntityTemplateReference>",
-          "value": [
-            "d530f8950a08dc93",
-            "d8f6da854732eb66"
-          ]
-        },
-        "m_targetEntity": {
-          "type": "SEntityTemplateReference",
-          "value": {
-            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
-            "ref": "11b420629d3ee72e"
-          }
-        }
-      }
-    },
     "ded564ff530e4e6f": {
       "blueprint": "[modules:/zentity.class].pc_entityblueprint",
       "factory": "[modules:/zentity.class].pc_entitytype",
       "name": "Intro New start P1",
       "parent": "fffffffffffffffe"
+    },
+    "ded8dcaa5a4597ee": {
+      "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
+      "factory": "[modules:/zentitygroup.class].pc_entitytype",
+      "name": "EntityTrack_ Camera_temp",
+      "parent": "d6c7ed978246643a",
+      "properties": {
+        "m_aTracksAndGroups": {
+          "postInit": true,
+          "type": "TArray<SEntityTemplateReference>",
+          "value": [
+            "d9052afb9c1b199c"
+          ]
+        },
+        "m_targetEntity": {
+          "type": "SEntityTemplateReference",
+          "value": {
+            "exposedEntity": "CameraEntity01",
+            "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+            "ref": "11b420629d3ee72e"
+          }
+        }
+      }
     },
     "dedd18098d13b01b": {
       "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
@@ -22735,6 +22717,12 @@
         }
       }
     },
+    "df4db3e22230faae": {
+      "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
+      "factory": "[modules:/zheroitemaction.class].pc_entitytype",
+      "name": "HeroItemAction 3",
+      "parent": "d6b0af3e7df43c0a"
+    },
     "df4eb5b0da297a0a": {
       "blueprint": "[modules:/zentitygroup.class].pc_entityblueprint",
       "factory": "[modules:/zentitygroup.class].pc_entitytype",
@@ -22944,11 +22932,52 @@
         }
       }
     },
-    "df64a79378fbb20a": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "ValueBool_Basic",
-      "parent": "d02926f0c73767cf"
+    "df63592bcf35ef12": {
+      "blueprint": "[modules:/zitemspawner.class].pc_entityblueprint",
+      "events": {
+        "Item": {
+          "SetItem": [
+            "da5c231c34607a51"
+          ]
+        },
+        "ItemReady": {
+          "PickupIntoPocket": [
+            "da5c231c34607a51"
+          ]
+        }
+      },
+      "factory": "[modules:/zitemspawner.class].pc_entitytype",
+      "name": "ItemSpawner_GhostCoin_02",
+      "parent": "d6b0af3e7df43c0a",
+      "properties": {
+        "m_bSpawnOnStart": {
+          "type": "bool",
+          "value": false
+        },
+        "m_eidParent": {
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -3.6442792415618896,
+              "y": 236.431640625,
+              "z": 1.3631997108459473
+            },
+            "rotation": {
+              "x": 0,
+              "y": 0,
+              "z": 0
+            }
+          }
+        },
+        "m_rMainItemKey": {
+          "type": "SEntityTemplateReference",
+          "value": "d7a5e0949b80af0c"
+        }
+      }
     },
     "df7434bb3cc09689": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
@@ -23056,6 +23085,12 @@
         }
       }
     },
+    "df86c38170cdea1f": {
+      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
+      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
+      "name": "ValueBool_Basic",
+      "parent": "dca856e444361861"
+    },
     "df9097ac777fa53d": {
       "blueprint": "005AEBE4BDFCD1C9",
       "events": {
@@ -23132,12 +23167,6 @@
           }
         }
       }
-    },
-    "df91d00d074012c9": {
-      "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
-      "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
-      "name": "Intro_Start",
-      "parent": "dff5aa5f9387664b"
     },
     "df99c04af1aa9a21": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
@@ -23669,10 +23698,10 @@
         }
       }
     },
-    "dff5aa5f9387664b": {
+    "dfebf02800c5c8b5": {
       "blueprint": "[modules:/zentity.class].pc_entityblueprint",
       "factory": "[modules:/zentity.class].pc_entitytype",
-      "name": "Intro New start P1",
+      "name": "Intro New start P0",
       "parent": "fffffffffffffffe"
     },
     "dff602c036749779": {

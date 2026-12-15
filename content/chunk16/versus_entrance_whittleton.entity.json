@@ -1822,6 +1822,34 @@
       "name": "Gameplay_Start",
       "parent": "d8f3574ce800ef5e"
     },
+    "d1a475959c12f3eb": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "d2100fdaa5cc5d9a",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -49.61353302001953,
+              "y": 70.93222045898438,
+              "z": 5.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -92.20573628374183
+            }
+          }
+        }
+      }
+    },
     "d1a63e0b358549ce": {
       "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
       "factory": "[modules:/zcompositeentity.class].pc_entitytype",
@@ -5533,6 +5561,34 @@
       "name": "SignalFork_Void",
       "parent": "d3947e7b3fb013de"
     },
+    "d4cbd9cc14aa9bd1": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "d2100fdaa5cc5d9a",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -118.5342025756836,
+              "y": -23.78213882446289,
+              "z": 4.923007011413574
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -177.34907751734522
+            }
+          }
+        }
+      }
+    },
     "d4d0b91a9e20dbcf": {
       "blueprint": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entityblueprint",
       "factory": "[assembly:/_pro/design/logic/valuebool.template?/valuebool_basic.entitytemplate].pc_entitytype",
@@ -9203,6 +9259,62 @@
       "name": "SignalFork_Void",
       "parent": "d0406cc16fd30a9a"
     },
+    "d8d305371410c2c8": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "d2100fdaa5cc5d9a",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -114.22816467285156,
+              "y": 73.62328338623047,
+              "z": 4.99557638168335
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 68.94580137678444
+            }
+          }
+        }
+      }
+    },
+    "d8d5502c1a868d19": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "d2100fdaa5cc5d9a",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -22.538616180419922,
+              "y": -92.20475769042969,
+              "z": 5.0
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -13.033040588527683
+            }
+          }
+        }
+      }
+    },
     "d8d64c98b2e77b1d": {
       "blueprint": "[modules:/zheroitemaction.class].pc_entityblueprint",
       "factory": "[modules:/zheroitemaction.class].pc_entitytype",
@@ -10388,6 +10500,34 @@
         "AudioEmitters": [
           "fffffffffffffffe"
         ]
+      }
+    },
+    "da74489992ece9d8": {
+      "blueprint": "[modules:/zcompositeentity.class].pc_entityblueprint",
+      "factory": "[modules:/zcompositeentity.class].pc_entitytype",
+      "name": "New respawn",
+      "parent": "d2100fdaa5cc5d9a",
+      "properties": {
+        "m_eidParent": {
+          "postInit": true,
+          "type": "SEntityTemplateReference",
+          "value": "fffffffffffffffe"
+        },
+        "m_mTransform": {
+          "type": "SMatrix43",
+          "value": {
+            "position": {
+              "x": -141.49122619628906,
+              "y": -56.71305847167969,
+              "z": 4.849878311157227
+            },
+            "rotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": -96.19363274911404
+            }
+          }
+        }
       }
     },
     "da75c2579c9377a2": {
@@ -15378,7 +15518,12 @@
             "df0bf7b5da84f2d0",
             "dba172c1de67984b",
             "d67244fefd7e6495",
-            "deb3e62548eddadb"
+            "deb3e62548eddadb",
+            "d4cbd9cc14aa9bd1",
+            "d8d305371410c2c8",
+            "d1a475959c12f3eb",
+            "d8d5502c1a868d19",
+            "da74489992ece9d8"
           ]
         }
       }
