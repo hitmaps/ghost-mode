@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"d485610dd591b587\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"0b451eda16065a21\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"1c4778d210fb88f0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"4e2efd4464ba326a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"1611bd4567580bfd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"fcb21f6ed4c8d0f4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"f6223933f530a5d2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"a4751e4dfb1bf6d5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"d8ae48ee2fe08f14\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"a42808a88e8a3dda\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"7332759dca59d672\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"9934f109c1b6bcdd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"05ce79c3f667a348\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"04728d4524fc2e70\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"9ff9ea6c10e04332\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"a0f80ac8149709fa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"0b05d1e518a3879d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"c118e9b13ef36a01\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"88a9ecd0fc8d9213\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"ba051f81ded0b3fd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"fc69bba9474345e3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"a8d2fc5327de65b1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"0bc904943a89f5c3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"70ab7cc95cb8c7d8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"3354a47d2b152aea\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"ff3a73b2943d894a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"2a5828ae76464979\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"fa463561930fabb1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"ae3b93df18531f23\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"dfa671d86734a01b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"b89058b0180589dd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"ae4ba04593bdec79\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"3713dab3b0129ac0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"13294d34d4591f11\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"5fd8ce20d47bbb44\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"8adc02a09c8d2ba8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"3151c69d6f05c1cb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"48fe098bd018f703\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"345ef824a57770cc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"d95ca9f43e8d7ead\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"eabf0e6eddd32812\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"05516475f740d812\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"fbfbfefd0cfb3254\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"6c028019abb77c7d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"dcb945e183561b79\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"95ac3662f61690b6\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"d63b296d351ac1ad\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"4e688a683d37c7af\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"01cea22207a1144b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"93613b1b1c45a69f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"bdf166f99d0aa332\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/npc_mission_spider.brick].pc_entitytype\"},{\"ref\":\"9b614b9b64d577d6\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"0d25206d5afff2cb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"a14853ed41bfdb3f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"c3f59f5fea27726e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"0133747a6310b7d1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"ab9836ee0feeb220\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"94f8d4b9432d3b03\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"},{\"ref\":\"88336aea85192b43\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_streets.brick].pc_entitytype\"},{\"ref\":\"ed8ec6673b4ffca4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_streets.brick].pc_entitytype\"},{\"ref\":\"e6158213964e5bf8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"a223350f23f8c671\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"ded282c1c4076faa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"8348dcb1108b3a72\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"8a1cc6c7a532b432\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype\"},{\"ref\":\"4a8330a3fc4a7df9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -9088,11 +9093,279 @@
     "[assembly:/_pro/scenes/missions/marrakesh/npc_ambient_shisha_generic.brick].pc_entitytype",
     "[assembly:/_pro/scenes/missions/marrakesh/npc_ambient_streets_generic.brick].pc_entitytype",
     "[assembly:/_pro/scenes/missions/marrakesh/npc_mission_spider.brick].pc_entitytype",
-    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/marrakesh/dressing_streets.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "d485610dd591b587"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "0b451eda16065a21"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "1c4778d210fb88f0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "4e2efd4464ba326a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "1611bd4567580bfd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "fcb21f6ed4c8d0f4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "f6223933f530a5d2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "a4751e4dfb1bf6d5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "d8ae48ee2fe08f14"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "a42808a88e8a3dda"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "7332759dca59d672"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "9934f109c1b6bcdd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "05ce79c3f667a348"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "04728d4524fc2e70"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "9ff9ea6c10e04332"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "a0f80ac8149709fa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "0b05d1e518a3879d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "c118e9b13ef36a01"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "88a9ecd0fc8d9213"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "ba051f81ded0b3fd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "fc69bba9474345e3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "a8d2fc5327de65b1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "0bc904943a89f5c3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "70ab7cc95cb8c7d8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "3354a47d2b152aea"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "ff3a73b2943d894a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "2a5828ae76464979"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "fa463561930fabb1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "ae3b93df18531f23"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "dfa671d86734a01b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "b89058b0180589dd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "ae4ba04593bdec79"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "3713dab3b0129ac0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "13294d34d4591f11"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "5fd8ce20d47bbb44"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "8adc02a09c8d2ba8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "3151c69d6f05c1cb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "48fe098bd018f703"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "345ef824a57770cc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "d95ca9f43e8d7ead"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "eabf0e6eddd32812"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "05516475f740d812"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "fbfbfefd0cfb3254"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "6c028019abb77c7d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "dcb945e183561b79"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "95ac3662f61690b6"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "d63b296d351ac1ad"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "4e688a683d37c7af"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "01cea22207a1144b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "93613b1b1c45a69f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/npc_mission_spider.brick].pc_entitytype",
+      "ref": "bdf166f99d0aa332"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "9b614b9b64d577d6"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "0d25206d5afff2cb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "a14853ed41bfdb3f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "c3f59f5fea27726e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "0133747a6310b7d1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "ab9836ee0feeb220"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "94f8d4b9432d3b03"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_streets.brick].pc_entitytype",
+      "ref": "88336aea85192b43"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_streets.brick].pc_entitytype",
+      "ref": "ed8ec6673b4ffca4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "e6158213964e5bf8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "a223350f23f8c671"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "ded282c1c4076faa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "8348dcb1108b3a72"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/mission_marrakesh_spider.brick].pc_entitytype",
+      "ref": "8a1cc6c7a532b432"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/marrakesh/dressing_market.brick].pc_entitytype",
+      "ref": "4a8330a3fc4a7df9"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

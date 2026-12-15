@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[],\"slot11\":[],\"slot12\":[],\"slot13\":[],\"slot14\":[],\"slot15\":[],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"3d58d1587e357b9a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"a9bdb134253bcc06\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"f6c59bb01b7549e9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"2fc09dc27ff7c7ed\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"b6478bf0ad388e9a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"8831bbb3bd5c0374\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"73eb6cdbef365ec1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"d775618a50a2ecf0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"0bb8467bffbcf872\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"8844bd9e7e41a876\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"8b19e3f913267fe1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"22dbd0f3b0ce3b44\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"d79c9a2041ef8f43\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"f762961e676d87f6\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"d58c7218c0702804\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"e57da51b998b4134\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"f757faa589abf387\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"709f791d32622033\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"d279e8e8ff379758\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"cd3c42db956dd36a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"1e2f6e9667c2cecf\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"c661fee14d649c66\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"c14b0e2a837e65bd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"40fc104715bdef47\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"508cb099b6250d28\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"40686140dc56644e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"dd9bb68afc78420a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"e1cf76afb568178c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"771a804f9fb417ad\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"},{\"ref\":\"3e8f7a8799c605a1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -5554,7 +5559,128 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "3d58d1587e357b9a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "a9bdb134253bcc06"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "f6c59bb01b7549e9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "2fc09dc27ff7c7ed"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "b6478bf0ad388e9a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "8831bbb3bd5c0374"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "73eb6cdbef365ec1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "d775618a50a2ecf0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "0bb8467bffbcf872"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "8844bd9e7e41a876"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "8b19e3f913267fe1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "22dbd0f3b0ce3b44"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "d79c9a2041ef8f43"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "f762961e676d87f6"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "d58c7218c0702804"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "e57da51b998b4134"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "f757faa589abf387"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "709f791d32622033"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "d279e8e8ff379758"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "cd3c42db956dd36a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "1e2f6e9667c2cecf"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "c661fee14d649c66"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "c14b0e2a837e65bd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "40fc104715bdef47"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "508cb099b6250d28"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "40686140dc56644e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "dd9bb68afc78420a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "e1cf76afb568178c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "771a804f9fb417ad"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/scenario_raccoon.brick].pc_entitytype",
+      "ref": "3e8f7a8799c605a1"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

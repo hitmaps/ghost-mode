@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[],\"slot11\":[],\"slot12\":[],\"slot13\":[],\"slot14\":[],\"slot15\":[],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"4abdcd617f9d29b5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"7a829612991ff526\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"56935997c4feff47\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"269a70c8ec1c7bca\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"45ae3dd83ab5a490\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"fb232ae147ab9cca\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"a1301756fba25af3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"950216a5c795a386\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"614e79f20ed8d452\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"74b7a026c51f6a9e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"8b084e0e90926c37\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"9be6f4411c33ade8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"3dd8c400069150bc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"a5cc3552cc83602e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"d114916fb1f4674c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"dbc174c8467d9496\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"4193fa70f6a91547\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"16c822fdda7c4702\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"8a5177e42fcea049\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"143e60b65e027858\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"e44be7fab64e8cdf\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"0f094dabef55629e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"e98578201cc8c545\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"03e7b4327c7b286b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"9aafb3257e83e604\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"0679ecfa6dcf2934\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"d1ad3efdf5e15a40\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"c1c889969191ea55\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"c080b5411d80bf2e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"558a805c973b1b63\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"e5ffef3b0d3be0ac\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"33e51de751fdb07b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"6ab073aa7d849021\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"5a087bd01023cccb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"3b02eaebed51ff43\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"1d92792bbcaca294\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"359db014306febf2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"ea69a9d5e1865810\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"aa82fada7270d7b0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"6a9ebb241ca7d882\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"43b7c2dc1036daea\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"65becc9bf3e2361d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"e5fe6f9a0c010683\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"303ff840c35ade15\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"1f8398704f244dd4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"599603991f4f5591\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"814fb47c2148dcdb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"278789aa89c64e27\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"70fcb4e2f4805742\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"34cc6aa2c4fcd0a3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"7c6e6b9cc167330d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"ac9ad3e0b1a1ad46\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"84658915c482f20e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype\"},{\"ref\":\"3213d02ef2e6f860\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"03a6da2222b7722f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"d9ed43b9ef9ab3a4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"11d1bc8a96c4c3fc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"},{\"ref\":\"36a1134affa7b4c3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -16265,7 +16270,240 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "4abdcd617f9d29b5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "7a829612991ff526"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "56935997c4feff47"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "269a70c8ec1c7bca"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "45ae3dd83ab5a490"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "fb232ae147ab9cca"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "a1301756fba25af3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "950216a5c795a386"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "614e79f20ed8d452"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "74b7a026c51f6a9e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "8b084e0e90926c37"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "9be6f4411c33ade8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "3dd8c400069150bc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "a5cc3552cc83602e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "d114916fb1f4674c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "dbc174c8467d9496"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "4193fa70f6a91547"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "16c822fdda7c4702"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "8a5177e42fcea049"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "143e60b65e027858"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "e44be7fab64e8cdf"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "0f094dabef55629e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "e98578201cc8c545"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "03e7b4327c7b286b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "9aafb3257e83e604"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "0679ecfa6dcf2934"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "d1ad3efdf5e15a40"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "c1c889969191ea55"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "c080b5411d80bf2e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "558a805c973b1b63"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "e5ffef3b0d3be0ac"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "33e51de751fdb07b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "6ab073aa7d849021"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "5a087bd01023cccb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "3b02eaebed51ff43"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "1d92792bbcaca294"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "359db014306febf2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "ea69a9d5e1865810"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "aa82fada7270d7b0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "6a9ebb241ca7d882"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "43b7c2dc1036daea"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "65becc9bf3e2361d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "e5fe6f9a0c010683"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "303ff840c35ade15"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "1f8398704f244dd4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "599603991f4f5591"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "814fb47c2148dcdb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "278789aa89c64e27"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "70fcb4e2f4805742"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "34cc6aa2c4fcd0a3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "7c6e6b9cc167330d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "ac9ad3e0b1a1ad46"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/location.brick].pc_entitytype",
+      "ref": "84658915c482f20e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "3213d02ef2e6f860"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "03a6da2222b7722f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "d9ed43b9ef9ab3a4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "11d1bc8a96c4c3fc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/paris/gameplay_palace_fashionshow.brick].pc_entitytype",
+      "ref": "36a1134affa7b4c3"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

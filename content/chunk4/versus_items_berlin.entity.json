@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[],\"slot11\":[],\"slot12\":[],\"slot13\":[],\"slot14\":[],\"slot15\":[],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"2fe7a08b22c9145c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"79ae125ece8ca8bb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"fc70e11724aa1e59\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"f0732a32dcedb3fe\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"252d4d09c2af1cfa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"0875a0a00e8a5564\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"2b3258345298ec23\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"73673eba29b96c91\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"04c7fa764c4719ca\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"55391cae0dc280cd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"af304acac44a8336\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"98469e437d9f48ce\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"bbeb87a9eb10c209\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"8030b2ea4cb2bc07\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"b1b6a5e4fb50b609\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"e45a5ebec9edc310\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"74748c2097493960\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"a24a1ac24e00b9b1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"f5e3b5ff45125124\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"46e6b6b1ba655b23\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"8187a897fb2cf4ff\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"d68343f0eb0f9a75\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"6b43791723c1fce9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"4a28365188d702b0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"7f12d82614ae1092\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"70c19a09cd54c2b0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"f625bd1b1064f735\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"230305cd2cf555aa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"219555f5fbd8c574\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"99016439060c7860\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"ef795ab6a355fec1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"9f08d735623e16f1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"6d9233c6b3c6b303\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"f17072a89b99e64f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"1b939e49cf306445\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"},{\"ref\":\"ca5af1da6eb8b716\",\"externalScene\":\"[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -5795,7 +5800,152 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "2fe7a08b22c9145c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "79ae125ece8ca8bb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "fc70e11724aa1e59"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "f0732a32dcedb3fe"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "252d4d09c2af1cfa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "0875a0a00e8a5564"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "2b3258345298ec23"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "73673eba29b96c91"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "04c7fa764c4719ca"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "55391cae0dc280cd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "af304acac44a8336"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "98469e437d9f48ce"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "bbeb87a9eb10c209"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "8030b2ea4cb2bc07"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "b1b6a5e4fb50b609"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "e45a5ebec9edc310"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "74748c2097493960"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "a24a1ac24e00b9b1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "f5e3b5ff45125124"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "46e6b6b1ba655b23"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "8187a897fb2cf4ff"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "d68343f0eb0f9a75"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "6b43791723c1fce9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "4a28365188d702b0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "7f12d82614ae1092"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "70c19a09cd54c2b0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "f625bd1b1064f735"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "230305cd2cf555aa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "219555f5fbd8c574"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "99016439060c7860"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "ef795ab6a355fec1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "9f08d735623e16f1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "6d9233c6b3c6b303"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "f17072a89b99e64f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "1b939e49cf306445"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/edgy/mission_fox/scenario_fox.brick].pc_entitytype",
+      "ref": "ca5af1da6eb8b716"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

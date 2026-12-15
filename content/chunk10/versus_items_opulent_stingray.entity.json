@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"e96808a9db04c31d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"3c10e053f24b435b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"7ebac743e24bfdb2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"f1990e5957219639\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"0c1a6c8e7e2b989a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"60de7670c690d6c0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"3d0907272b730b1c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"8521f3c325a4739a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"76c2891e6b7c2902\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"9595014220be590d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"2d3e0090fc6217d6\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"40d5d1d8eee12c35\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"cfc65f86d5931752\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"0bb0de8174ec7fc4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"b43f7e0c5818dbca\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"6efd65bd98e29da3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"30bc4949bfcc9872\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"3442a3982ba2e17b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"128c30e8f0cb17b0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"7e2816d097365881\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"221fff583f56363c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"fae2a7dd630e18b2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"4d8179d670320efd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"a42391a4f5a1db8c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"a209a1ad4f1f4dfa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"ad8447fb5d46ff1e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"},{\"ref\":\"4db659157d87165e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -4101,7 +4106,116 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "e96808a9db04c31d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "3c10e053f24b435b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "7ebac743e24bfdb2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "f1990e5957219639"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "0c1a6c8e7e2b989a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "60de7670c690d6c0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "3d0907272b730b1c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "8521f3c325a4739a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "76c2891e6b7c2902"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "9595014220be590d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "2d3e0090fc6217d6"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "40d5d1d8eee12c35"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "cfc65f86d5931752"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "0bb0de8174ec7fc4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "b43f7e0c5818dbca"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "6efd65bd98e29da3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "30bc4949bfcc9872"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "3442a3982ba2e17b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "128c30e8f0cb17b0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "7e2816d097365881"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "221fff583f56363c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "fae2a7dd630e18b2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "4d8179d670320efd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "a42391a4f5a1db8c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "a209a1ad4f1f4dfa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "ad8447fb5d46ff1e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/opulent/mission_stingray/scenario_stingray.brick].pc_entitytype",
+      "ref": "4db659157d87165e"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

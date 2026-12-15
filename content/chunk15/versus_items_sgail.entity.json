@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"96799c4cf2add05a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"faa0579b32082401\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"7482e05d01d74ba3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"83044c2fe24e0a21\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"c7debf7a31f7ef48\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"b3d9c043eaef1765\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"011244ae2a984f8d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"d024d5ef73924f3f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"a87f0526623900a5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"e92dfb1ff88fc547\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"057ad4b7f8baa3fc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"cafb4819178d65fa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"950f2313c1552c02\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"71898d857feed6ff\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"5115b7ebc97519fa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"c208994e147979a1\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"2dedd7f8d4d44b8b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"92a9de92633a4bec\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"5f203ddd1e6a70f3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"90fff2bea65c3882\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"887cd1eda88d535b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"b1ed8a1f4cfd3bcb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"7e62adf4f78d386a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"f690b6d94a217d7e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"5291288ff18adfa6\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"05491f3d7e0a721c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"690360a585e3232f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"f769c752de358c00\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"8764f804cb4902d9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"0fc3adbe3ed38ec0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"cada3c2a995b475e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"9b74b664218908a3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"f681b3bf02a707be\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"d6099ad745455f3a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"7eea8c26686fa25f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"318ec6b136fe1903\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"e9ede54ba399ee6e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"b89862534216e250\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"2820330dd00317f0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"0f816f2ebd82682c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"7fa9e9ee8f501bf2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"293bca3b24b15510\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"a9d17f3e03330608\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"b2d6b71a1527ef86\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"aeeb669b8a0146fc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"2c806098b4c2179f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"c92e6f5057f52e4b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"3dc3ff0458382d4d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"054fde2371db3496\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"73775d3f009ddc6a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"49d5f2a55f6a7e5f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"04a351041b0feced\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"5eb19ba3d1277290\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"f78cbc62b05545b3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"2b2c9c09b425dcc5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"42bd53d25d739b72\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"8323bb37be3f1002\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"3c060d1418cb854b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"4cfcbb7bf6fa5aef\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"},{\"ref\":\"c8abf05a49c7234e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -7412,7 +7417,248 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "96799c4cf2add05a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "faa0579b32082401"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "7482e05d01d74ba3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "83044c2fe24e0a21"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "c7debf7a31f7ef48"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "b3d9c043eaef1765"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "011244ae2a984f8d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "d024d5ef73924f3f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "a87f0526623900a5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "e92dfb1ff88fc547"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "057ad4b7f8baa3fc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "cafb4819178d65fa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "950f2313c1552c02"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "71898d857feed6ff"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "5115b7ebc97519fa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "c208994e147979a1"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "2dedd7f8d4d44b8b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "92a9de92633a4bec"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "5f203ddd1e6a70f3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "90fff2bea65c3882"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "887cd1eda88d535b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "b1ed8a1f4cfd3bcb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "7e62adf4f78d386a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "f690b6d94a217d7e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "5291288ff18adfa6"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "05491f3d7e0a721c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "690360a585e3232f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "f769c752de358c00"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "8764f804cb4902d9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "0fc3adbe3ed38ec0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "cada3c2a995b475e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "9b74b664218908a3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "f681b3bf02a707be"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "d6099ad745455f3a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "7eea8c26686fa25f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "318ec6b136fe1903"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "e9ede54ba399ee6e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "b89862534216e250"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "2820330dd00317f0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "0f816f2ebd82682c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "7fa9e9ee8f501bf2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "293bca3b24b15510"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "a9d17f3e03330608"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "b2d6b71a1527ef86"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "aeeb669b8a0146fc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "2c806098b4c2179f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "c92e6f5057f52e4b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "3dc3ff0458382d4d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "054fde2371db3496"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "73775d3f009ddc6a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "49d5f2a55f6a7e5f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "04a351041b0feced"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "5eb19ba3d1277290"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "f78cbc62b05545b3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "2b2c9c09b425dcc5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "42bd53d25d739b72"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "8323bb37be3f1002"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "3c060d1418cb854b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "4cfcbb7bf6fa5aef"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/theark/scenario_magpie.brick].pc_entitytype",
+      "ref": "c8abf05a49c7234e"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"85d7a1499a4a72f5\"}],\"slot18\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"3e8ce865ff5c76c8\"}],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"f504e03cc860c6ce\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"c9c9e2bec22f9268\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"d54aa8a811c8a2f2\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"aa908c44f3142e92\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"9cd686fcbbdf75a9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"ea75f9ae4e41d37f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"a7bd891159f26b37\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"75778b8926d4c314\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"887ad8a143cdde83\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"701430c6973dbcb4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"3fefc11242578515\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"9d036cbb068f3dcb\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"d3f92a06f0a626a4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"1ddaf87f25e82d2b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"cfb3bcaaf8c56930\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"1cadf4b3def4ba37\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"b6093eddb6ba0a16\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"43c6d2a93688d945\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"b0338715b53f4b60\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"a496bb93ade09f2c\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"cfe0f9c1c55f361b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"989c30ce610d470f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"3728c34fe1c8fb13\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"1807e9a8d7edc9d4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"342b7aac89d07b96\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"3bd539062267de78\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"f73f8a448b41686e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"b8594cbe1f8f55db\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"3931be94cde603ad\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"ce4b899d9ddfd270\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"a1adf9e591f2f27d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"76ab80a73a33ad33\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"4475c7fa5c8daaac\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"93142d7bd51c4853\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"30cbddb5b337dba8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"fba63ebbc9897625\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"8f37a50279f17905\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"04bd0a42ea60a7c0\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"008e2ab27ac08c0d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"826423118b814276\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"c1ef79f7626e4bb9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"bc423879e0457e9d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"dc7fede211960644\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"6a9964ae3114d55a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"51354597e970582d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"9951c81c56cbbc2f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"e5e44026aba52b35\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"bf8e14e0078fd19e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"5344faddef8e78e8\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"da30e05709679b93\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"2539a836c88127cd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"b988642c2d08b4b7\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"be32c6107eed7ea4\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"fe9827c15631d5a7\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"2bb53994aae3ed60\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"566574fc6f02bd1f\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"e14e8fe66683c6e9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"812b2276f302cca5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"90c3e7c9d60ee200\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"d416f270499a6e68\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"c3750296b1e896f9\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"3c1d9e4c7e0d783e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"267499289e6553b5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"b8c63ab0a30fa653\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"5c0c6af27a17501e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"},{\"ref\":\"12f5f75fa9bffc39\",\"externalScene\":\"[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -7972,7 +7977,272 @@
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "f504e03cc860c6ce"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "c9c9e2bec22f9268"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "d54aa8a811c8a2f2"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "aa908c44f3142e92"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "9cd686fcbbdf75a9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "ea75f9ae4e41d37f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "a7bd891159f26b37"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "75778b8926d4c314"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "887ad8a143cdde83"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "701430c6973dbcb4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "3fefc11242578515"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "9d036cbb068f3dcb"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "d3f92a06f0a626a4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "1ddaf87f25e82d2b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "cfb3bcaaf8c56930"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "1cadf4b3def4ba37"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "b6093eddb6ba0a16"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "43c6d2a93688d945"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "b0338715b53f4b60"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "a496bb93ade09f2c"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "cfe0f9c1c55f361b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "989c30ce610d470f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "3728c34fe1c8fb13"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "1807e9a8d7edc9d4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "342b7aac89d07b96"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "3bd539062267de78"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "f73f8a448b41686e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "b8594cbe1f8f55db"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "3931be94cde603ad"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "ce4b899d9ddfd270"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "a1adf9e591f2f27d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "76ab80a73a33ad33"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "4475c7fa5c8daaac"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "93142d7bd51c4853"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "30cbddb5b337dba8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "fba63ebbc9897625"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "8f37a50279f17905"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "04bd0a42ea60a7c0"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "008e2ab27ac08c0d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "826423118b814276"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "c1ef79f7626e4bb9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "bc423879e0457e9d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "dc7fede211960644"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "6a9964ae3114d55a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "51354597e970582d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "9951c81c56cbbc2f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "e5e44026aba52b35"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "bf8e14e0078fd19e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "5344faddef8e78e8"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "da30e05709679b93"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "2539a836c88127cd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "b988642c2d08b4b7"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "be32c6107eed7ea4"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "fe9827c15631d5a7"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "2bb53994aae3ed60"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "566574fc6f02bd1f"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "e14e8fe66683c6e9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "812b2276f302cca5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "90c3e7c9d60ee200"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "d416f270499a6e68"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "c3750296b1e896f9"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "3c1d9e4c7e0d783e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "267499289e6553b5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "b8c63ab0a30fa653"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "5c0c6af27a17501e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/mumbai/scenario_mongoose.brick].pc_entitytype",
+      "ref": "12f5f75fa9bffc39"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [

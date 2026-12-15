@@ -14,6 +14,11 @@
       "name": "GhostModeCreator outfit manipulator v1",
       "parent": "fffffffffffffffe",
       "text": "{\"count\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"dc6d8d51c8a97f44\"}],\"slot0\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"6eb7fde945c3904e\"}],\"slot1\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"7ba49bd5d1fee9b8\"}],\"slot10\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"619248b128e6e656\"}],\"slot11\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"aa7ef5d163c892fa\"}],\"slot12\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"a651f2b744b6196f\"}],\"slot13\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"b7af819b26f5513e\"}],\"slot14\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"91f3f13ef77f6336\"}],\"slot15\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e0b2831b3e5508d1\"}],\"slot16\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"481cc8862d90d1fd\"}],\"slot17\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"85d7a1499a4a72f5\"}],\"slot18\":[],\"slot19\":[],\"slot2\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"1d5c09a150aee271\"}],\"slot20\":[],\"slot21\":[],\"slot22\":[],\"slot23\":[],\"slot24\":[],\"slot25\":[],\"slot26\":[],\"slot27\":[],\"slot28\":[],\"slot29\":[],\"slot3\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cc51f9896e3da920\"}],\"slot4\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"d646d37d1f4187ea\"}],\"slot5\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c313f12e719cd3dc\"}],\"slot6\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"f81b8ddbcf353430\"}],\"slot7\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"c7efc639bb8b3a85\"}],\"slot8\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"e6629e61ea32a1fd\"}],\"slot9\":[{\"externalScene\":\"[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype\",\"ref\":\"cab260f0d81e9865\"}]}"
+    },
+    {
+      "name": "GhostModeCreator removed loose items v1",
+      "parent": "fffffffffffffffe",
+      "text": "{\"deleted\":[{\"ref\":\"ffdbf6fc59e8880a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"7bbb73c26aae9531\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"97ac301ec9428a1a\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"cac6ddd40be18491\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"eae1f172dcc2cbff\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"4682e0cfdbeac50b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"7ff2b72c47c231fd\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"703a2fd3d29f3eed\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"c1e95806036d49fe\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"67bbccf2787c6796\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"3ac6e7821ac07c8e\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"f6316c915cea1a19\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"2529591c3260b4ec\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"50694c2d575c2f34\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"732896bf811a1b65\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"ea39f0e7c524ec4d\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"290c456737b6f115\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"172bf09ce0fa25b3\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"50f6282cf8f2b37b\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"4c6eb0bcbf85c839\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"9c9740bf471c3026\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"c0f422f8f91eeebc\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/location.brick].pc_entitytype\"},{\"ref\":\"7518578500734bb5\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"3f2130efa939affa\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"},{\"ref\":\"f7b3f30de1fc9205\",\"externalScene\":\"[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype\"}],\"emptied\":[]}"
     }
   ],
   "entities": {
@@ -8657,11 +8662,113 @@
   "externalScenes": [
     "[assembly:/_pro/scenes/missions/hokkaido/location.brick].pc_entitytype",
     "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
-    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype"
+    "[assembly:/_pro/scenes/bricks/vs_race_multiplayer.brick].pc_entitytype",
+    "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype"
   ],
   "extraBlueprintDependencies": [],
   "extraFactoryDependencies": [],
-  "overrideDeletes": [],
+  "overrideDeletes": [
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "ffdbf6fc59e8880a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "7bbb73c26aae9531"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "97ac301ec9428a1a"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "cac6ddd40be18491"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "eae1f172dcc2cbff"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "4682e0cfdbeac50b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "7ff2b72c47c231fd"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "703a2fd3d29f3eed"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "c1e95806036d49fe"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "67bbccf2787c6796"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "3ac6e7821ac07c8e"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "f6316c915cea1a19"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "2529591c3260b4ec"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "50694c2d575c2f34"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "732896bf811a1b65"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "ea39f0e7c524ec4d"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "290c456737b6f115"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "172bf09ce0fa25b3"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "50f6282cf8f2b37b"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "4c6eb0bcbf85c839"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/npc_mission_snowcrane.brick].pc_entitytype",
+      "ref": "9c9740bf471c3026"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/location.brick].pc_entitytype",
+      "ref": "c0f422f8f91eeebc"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "7518578500734bb5"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "3f2130efa939affa"
+    },
+    {
+      "externalScene": "[assembly:/_pro/scenes/missions/hokkaido/mission_snowcrane.brick].pc_entitytype",
+      "ref": "f7b3f30de1fc9205"
+    }
+  ],
   "pinConnectionOverrideDeletes": [],
   "pinConnectionOverrides": [],
   "propertyOverrides": [
