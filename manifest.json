@@ -2,7 +2,7 @@
 	"version": "2.3.1",
 	"id": "HITMAPS.GhostModeEnabler",
 	"name": "Ghost Mode",
-	"description": "Adds the necessary entities so HITMAN World of Assassination can support Ghost Mode on custom servers. Includes all Major Maps!",
+	"description": "Adds the necessary entities so HITMAN World of Assassination can support Ghost Mode on custom servers. Includes all major maps!",
 	"authors": ["MrMike", "ReisMiner", "Anthony Fuller"],
 	"contentFolders": ["content"],
 	"blobsFolders": ["blobs"],
