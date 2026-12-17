@@ -1,12 +1,12 @@
 {
-	"version": "2.3.1",
+	"version": "3.0.0",
 	"id": "HITMAPS.GhostModeEnabler",
 	"name": "Ghost Mode",
 	"description": "Adds the necessary entities so HITMAN World of Assassination can support Ghost Mode on custom servers. Includes all major maps!",
 	"authors": ["MrMike", "ReisMiner", "Anthony Fuller"],
 	"contentFolders": ["content"],
 	"blobsFolders": ["blobs"],
-	"frameworkVersion": "2.33.45",
+	"frameworkVersion": "2.33.47",
 	"supportedPlatforms": ["steam", "epic"],
 	"updateCheck": "https://github.com/hitmaps/ghost-mode/releases/latest/download/updates.json",
 	"localisation": {
