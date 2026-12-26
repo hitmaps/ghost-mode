@@ -3,10 +3,12 @@
 	"name": "Ghost Mode",
 	"description": "Adds the necessary entities so HITMAN World of Assassination can support Ghost Mode on custom servers. Includes all major maps!",
 	"authors": ["MrMike", "ReisMiner", "Anthony Fuller"],
-	"version": "3.0.0",
-	"frameworkVersion": "3.0.2",
+	"version": "3.1.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/hitmaps/ghost-mode",
-	"conditions": { "supportedGames": ["h3-steam", "h3-epic"] },
+	"conditions": {
+		"supportedGames": ["h3-steam", "h3-epic"]
+	},
 	"data": {
 		"contentFolders": ["content"],
 		"blobFolders": ["blobs"],
@@ -23,26 +25,60 @@
 			"UI_VS_RACE_ITEM_GHOST_PROXI_FREEZE_DESC": {
 				"english": "Place the Ghost Proximity Freeze Device in strategic places to slow your opponent down when they least expect it."
 			},
-			"UI_LOCATION_OPULENT_CITY": { "english": "Haven Island" },
-			"UI_LOCATION_PARIS_CITY": { "english": "Paris" },
-			"UI_LOCATION_ICA_FACILITY_CITY": { "english": "ICA Facility" },
-			"UI_LOCATION_COASTALTOWN_CITY": { "english": "Sapienza" },
-			"UI_LOCATION_MARRAKECH_CITY": { "english": "Marrakesh" },
-			"UI_LOCATION_BANGKOK_CITY": { "english": "Bangkok" },
-			"UI_LOCATION_COLORADO_CITY": { "english": "Colorado" },
-			"UI_LOCATION_HOKKAIDO_CITY": { "english": "Hokkaido" },
-			"UI_LOCATION_MUMBAI_CITY": { "english": "Mumbai" },
+			"UI_LOCATION_OPULENT_CITY": {
+				"english": "Haven Island"
+			},
+			"UI_LOCATION_PARIS_CITY": {
+				"english": "Paris"
+			},
+			"UI_LOCATION_ICA_FACILITY_CITY": {
+				"english": "ICA Facility"
+			},
+			"UI_LOCATION_COASTALTOWN_CITY": {
+				"english": "Sapienza"
+			},
+			"UI_LOCATION_MARRAKECH_CITY": {
+				"english": "Marrakesh"
+			},
+			"UI_LOCATION_BANGKOK_CITY": {
+				"english": "Bangkok"
+			},
+			"UI_LOCATION_COLORADO_CITY": {
+				"english": "Colorado"
+			},
+			"UI_LOCATION_HOKKAIDO_CITY": {
+				"english": "Hokkaido"
+			},
+			"UI_LOCATION_MUMBAI_CITY": {
+				"english": "Mumbai"
+			},
 			"UI_LOCATION_NORTHAMERICA_CITY": {
 				"english": "Whittleton Creek"
 			},
-			"UI_LOCATION_ROCKY_CITY": { "english": "Ambrose Island" },
-			"UI_LOCATION_NORTHSEA_CITY": { "english": "Isle of Sgàil" },
-			"UI_LOCATION_GREEDY_CITY": { "english": "New York" },
-			"UI_LOCATION_GOLDEN_CITY": { "english": "Dubai" },
-			"UI_LOCATION_ANCESTRAL_CITY": { "english": "Dartmoor" },
-			"UI_LOCATION_EDGY_CITY": { "english": "Berlin" },
-			"UI_LOCATION_WET_CITY": { "english": "Chongqing" },
-			"UI_LOCATION_ELEGANT_CITY": { "english": "Mendoza" }
+			"UI_LOCATION_ROCKY_CITY": {
+				"english": "Ambrose Island"
+			},
+			"UI_LOCATION_NORTHSEA_CITY": {
+				"english": "Isle of Sgàil"
+			},
+			"UI_LOCATION_GREEDY_CITY": {
+				"english": "New York"
+			},
+			"UI_LOCATION_GOLDEN_CITY": {
+				"english": "Dubai"
+			},
+			"UI_LOCATION_ANCESTRAL_CITY": {
+				"english": "Dartmoor"
+			},
+			"UI_LOCATION_EDGY_CITY": {
+				"english": "Berlin"
+			},
+			"UI_LOCATION_WET_CITY": {
+				"english": "Chongqing"
+			},
+			"UI_LOCATION_ELEGANT_CITY": {
+				"english": "Mendoza"
+			}
 		}
 	},
 	"options": [
@@ -50,7 +86,9 @@
 			"id": "change-this-to-something-else-79157961118fa1e5",
 			"type": "conditional",
 			"condition": "!mod_enabled(`BurnTheWitch.HeritageUI@14.0.3`)",
-			"data": { "contentFolders": ["gamemodesmenu"] }
+			"data": {
+				"contentFolders": ["gamemodesmenu"]
+			}
 		}
 	]
 }

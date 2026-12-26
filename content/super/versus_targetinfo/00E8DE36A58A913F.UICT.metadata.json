@@ -1,1 +1,8 @@
-{"id":"[assembly:/ui/controls/hud.swf?/hud.versus.targetinfoelement.uic].pc_entitytype","type":"UICT","references":["[modules:/zuicontrolentity.class].pc_entitytype","[assembly:/ui/controls/hud.swf?/hud.versus.targetinfoelement.uic].pc_entityblueprint"]}
+{
+	"id": "[assembly:/ui/controls/hud.swf?/hud.versus.targetinfoelement.uic].pc_entitytype",
+	"type": "UICT",
+	"references": [
+		"[modules:/zuicontrolentity.class].pc_entitytype",
+		"[assembly:/ui/controls/hud.swf?/hud.versus.targetinfoelement.uic].pc_entityblueprint"
+	]
+}

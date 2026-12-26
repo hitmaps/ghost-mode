@@ -1,1 +1,7 @@
-{"id":"[modules:/zhudversuscountdowncontroller.class].pc_entitytype","type":"CPPT","references":["[modules:/zhudversuscountdowncontroller.class].pc_entityblueprint"]}
+{
+	"id": "[modules:/zhudversuscountdowncontroller.class].pc_entitytype",
+	"type": "CPPT",
+	"references": [
+		"[modules:/zhudversuscountdowncontroller.class].pc_entityblueprint"
+	]
+}

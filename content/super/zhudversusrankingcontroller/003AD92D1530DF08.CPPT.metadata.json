@@ -1,1 +1,7 @@
-{"id":"[modules:/zhudversusrankingcontroller.class].pc_entitytype","type":"CPPT","references":["[modules:/zhudversusrankingcontroller.class].pc_entityblueprint"]}
+{
+	"id": "[modules:/zhudversusrankingcontroller.class].pc_entitytype",
+	"type": "CPPT",
+	"references": [
+		"[modules:/zhudversusrankingcontroller.class].pc_entityblueprint"
+	]
+}
