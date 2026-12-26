@@ -1,427 +1,56 @@
 {
-	"version": "3.0.0",
 	"id": "HITMAPS.GhostModeEnabler",
 	"name": "Ghost Mode",
 	"description": "Adds the necessary entities so HITMAN World of Assassination can support Ghost Mode on custom servers. Includes all major maps!",
 	"authors": ["MrMike", "ReisMiner", "Anthony Fuller"],
-	"contentFolders": ["content"],
-	"blobsFolders": ["blobs"],
-	"frameworkVersion": "2.33.47",
-	"supportedPlatforms": ["steam", "epic"],
-	"updateCheck": "https://github.com/hitmaps/ghost-mode/releases/latest/download/updates.json",
-	"localisation": {
-		"english": {
-			"UI_VS_RACE_ITEM_GHOST_PROXI_FLASH_NAME": "Ghost Proximity Flash Device",
-			"UI_VS_RACE_ITEM_GHOST_PROXI_FLASH_DESC": "Place the Ghost Proximity Flash Device in strategic places to flash your opponent when they least expect it.",
-			"UI_VS_RACE_ITEM_GHOST_PROXI_FREEZE_NAME": "Ghost Proximity Freeze Device",
-			"UI_VS_RACE_ITEM_GHOST_PROXI_FREEZE_DESC": "Place the Ghost Proximity Freeze Device in strategic places to slow your opponent down when they least expect it.",
-			"UI_LOCATION_OPULENT_CITY": "Haven Island",
-			"UI_LOCATION_PARIS_CITY": "Paris",
-			"UI_LOCATION_ICA_FACILITY_CITY": "ICA Facility",
-			"UI_LOCATION_COASTALTOWN_CITY": "Sapienza",
-			"UI_LOCATION_MARRAKECH_CITY": "Marrakesh",
-			"UI_LOCATION_BANGKOK_CITY": "Bangkok",
-			"UI_LOCATION_COLORADO_CITY": "Colorado",
-			"UI_LOCATION_HOKKAIDO_CITY": "Hokkaido",
-			"UI_LOCATION_MUMBAI_CITY": "Mumbai",
-			"UI_LOCATION_NORTHAMERICA_CITY": "Whittleton Creek",
-			"UI_LOCATION_ROCKY_CITY": "Ambrose Island",
-			"UI_LOCATION_NORTHSEA_CITY": "Isle of Sgàil",
-			"UI_LOCATION_GREEDY_CITY": "New York",
-			"UI_LOCATION_GOLDEN_CITY": "Dubai",
-			"UI_LOCATION_ANCESTRAL_CITY": "Dartmoor",
-			"UI_LOCATION_EDGY_CITY": "Berlin",
-			"UI_LOCATION_WET_CITY": "Chongqing",
-			"UI_LOCATION_ELEGANT_CITY": "Mendoza"
-		},
-		"french": {},
-		"italian": {},
-		"german": {},
-		"spanish": {},
-		"russian": {},
-		"chineseSimplified": {},
-		"chineseTraditional": {},
-		"japanese": {}
+	"version": "3.0.0",
+	"frameworkVersion": "3.0.2",
+	"url": "https://github.com/hitmaps/ghost-mode",
+	"conditions": { "supportedGames": ["h3-steam", "h3-epic"] },
+	"data": {
+		"contentFolders": ["content"],
+		"blobFolders": ["blobs"],
+		"localisation": {
+			"UI_VS_RACE_ITEM_GHOST_PROXI_FLASH_NAME": {
+				"english": "Ghost Proximity Flash Device"
+			},
+			"UI_VS_RACE_ITEM_GHOST_PROXI_FLASH_DESC": {
+				"english": "Place the Ghost Proximity Flash Device in strategic places to flash your opponent when they least expect it."
+			},
+			"UI_VS_RACE_ITEM_GHOST_PROXI_FREEZE_NAME": {
+				"english": "Ghost Proximity Freeze Device"
+			},
+			"UI_VS_RACE_ITEM_GHOST_PROXI_FREEZE_DESC": {
+				"english": "Place the Ghost Proximity Freeze Device in strategic places to slow your opponent down when they least expect it."
+			},
+			"UI_LOCATION_OPULENT_CITY": { "english": "Haven Island" },
+			"UI_LOCATION_PARIS_CITY": { "english": "Paris" },
+			"UI_LOCATION_ICA_FACILITY_CITY": { "english": "ICA Facility" },
+			"UI_LOCATION_COASTALTOWN_CITY": { "english": "Sapienza" },
+			"UI_LOCATION_MARRAKECH_CITY": { "english": "Marrakesh" },
+			"UI_LOCATION_BANGKOK_CITY": { "english": "Bangkok" },
+			"UI_LOCATION_COLORADO_CITY": { "english": "Colorado" },
+			"UI_LOCATION_HOKKAIDO_CITY": { "english": "Hokkaido" },
+			"UI_LOCATION_MUMBAI_CITY": { "english": "Mumbai" },
+			"UI_LOCATION_NORTHAMERICA_CITY": {
+				"english": "Whittleton Creek"
+			},
+			"UI_LOCATION_ROCKY_CITY": { "english": "Ambrose Island" },
+			"UI_LOCATION_NORTHSEA_CITY": { "english": "Isle of Sgàil" },
+			"UI_LOCATION_GREEDY_CITY": { "english": "New York" },
+			"UI_LOCATION_GOLDEN_CITY": { "english": "Dubai" },
+			"UI_LOCATION_ANCESTRAL_CITY": { "english": "Dartmoor" },
+			"UI_LOCATION_EDGY_CITY": { "english": "Berlin" },
+			"UI_LOCATION_WET_CITY": { "english": "Chongqing" },
+			"UI_LOCATION_ELEGANT_CITY": { "english": "Mendoza" }
+		}
 	},
-	"incompatibilities": ["HITMAPS.GhostModeHawkesBay", "Adam.GhostHaven"],
-	"dependencies": [
-		{
-			"_comment": "ICA/Dubai mount super without base: port Ghost controllers and their chunk1 dependencies",
-			"runtimeID": "00B8ABDAFC13B879",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"runtimeID": "00CDB6A131BAD78A",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"runtimeID": "000F23BDD6485C73",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"_comment": "bodyguard spots: Hokkaido's LD_IntermediateScreenplay helper (chunk8 only)",
-			"runtimeID": "005A93FF1E08C175",
-			"toChunk": 0
-		},
-		{
-			"runtimeID": "007BA33C78593593",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"runtimeID": "00FB00058D4D979C",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"runtimeID": "003053B120D24A7C",
-			"toChunk": 0,
-			"portFromChunk1": true
-		},
-		{
-			"_comment": "targetpicking - chunk18",
-			"runtimeID": "00C23BF513629EE3",
-			"portFromChunk1": true
-		},
-		{
-			"_comment": "respawn - chunk18",
-			"runtimeID": "00F585101B834A8C",
-			"portFromChunk1": true
-		},
-		{
-			"runtimeID": "00524CAE43CF13DD",
-			"toChunk": 1
-		},
-		{
-			"runtimeID": "00C3334E3FE72CBA",
-			"toChunk": 1
-		},
-		{
-			"_comment": "[assembly:/_pro/characters/templates/colorado/char_colorado_guards.template?/charset_militiabasic_m.entitytemplate].pc_entitytype - chunk21",
-			"runtimeID": "0093DE6A456EABD1",
-			"portFromChunk1": true
-		},
-		{
-			"_comment": "[assembly:/_pro/characters/templates/workers/service.template?/charset_cleanera_male.entitytemplate].pc_entitytype - chunk26",
-			"runtimeID": "008075A606306CC5"
-		}
-	],
-	"packagedefinition": [
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_PRO/Scenes/bricks/ui_versus.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_PRO/Scenes/bricks/vs_race_multiplayer.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "sheep",
-			"path": "[assembly:/_pro/scenes/missions/sheep/versus_items_newzealand.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "sheep",
-			"path": "[assembly:/_pro/scenes/missions/sheep/versus_entrance_newzealand.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "sheep",
-			"path": "[assembly:/_pro/scenes/missions/sheep/versus_targets_newzealand.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "sheep",
-			"path": "[assembly:/_pro/scenes/missions/sheep/outfits_anubis.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "sheep",
-			"path": "[assembly:/_pro/scenes/missions/sheep/lighting_day.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "opulent",
-			"path": "[assembly:/_PRO/Scenes/missions/opulent/mission_stingray/versus_entrance_opulent_stingray.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "opulent",
-			"path": "[assembly:/_PRO/Scenes/missions/opulent/mission_stingray/versus_items_opulent_stingray.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "opulent",
-			"path": "[assembly:/_PRO/Scenes/missions/opulent/mission_stingray/versus_targets_opulent_stingray.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "paris",
-			"path": "[assembly:/_pro/scenes/missions/paris/versus_entrance_paris.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "paris",
-			"path": "[assembly:/_pro/scenes/missions/paris/versus_items_paris.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "paris",
-			"path": "[assembly:/_pro/scenes/missions/paris/versus_targets_paris.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/versus_items_icafacility.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/versus_entrance_icafacility.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/thefacility/versus_targets_icafacility.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "coastaltown",
-			"path": "[assembly:/_pro/scenes/missions/coastaltown/versus_items_sapienza.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "coastaltown",
-			"path": "[assembly:/_pro/scenes/missions/coastaltown/versus_entrance_sapienza.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "coastaltown",
-			"path": "[assembly:/_pro/scenes/missions/coastaltown/versus_targets_sapienza.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "marrakesh",
-			"path": "[assembly:/_pro/scenes/missions/marrakesh/versus_items_marrakesh.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "marrakesh",
-			"path": "[assembly:/_pro/scenes/missions/marrakesh/versus_entrance_marrakesh.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "marrakesh",
-			"path": "[assembly:/_pro/scenes/missions/marrakesh/versus_targets_marrakesh.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "bangkok",
-			"path": "[assembly:/_pro/scenes/missions/bangkok/versus_items_bangkok.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "bangkok",
-			"path": "[assembly:/_pro/scenes/missions/bangkok/versus_entrance_bangkok.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "bangkok",
-			"path": "[assembly:/_pro/scenes/missions/bangkok/versus_targets_bangkok.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "colorado",
-			"path": "[assembly:/_pro/scenes/missions/colorado_2/versus_items_colorado.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "colorado",
-			"path": "[assembly:/_pro/scenes/missions/colorado_2/versus_entrance_colorado.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "colorado",
-			"path": "[assembly:/_pro/scenes/missions/colorado_2/versus_targets_colorado.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "hokkaido",
-			"path": "[assembly:/_pro/scenes/missions/hokkaido/versus_items_hokkaido.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "hokkaido",
-			"path": "[assembly:/_pro/scenes/missions/hokkaido/versus_entrance_hokkaido.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "hokkaido",
-			"path": "[assembly:/_pro/scenes/missions/hokkaido/versus_targets_hokkaido.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "mongoose",
-			"path": "[assembly:/_pro/scenes/missions/mumbai/versus_items_mumbai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "mongoose",
-			"path": "[assembly:/_pro/scenes/missions/mumbai/versus_entrance_mumbai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "mongoose",
-			"path": "[assembly:/_pro/scenes/missions/mumbai/versus_targets_mumbai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "skunk",
-			"path": "[assembly:/_pro/scenes/missions/skunk/versus_items_whittleton.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "skunk",
-			"path": "[assembly:/_pro/scenes/missions/skunk/versus_entrance_whittleton.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "skunk",
-			"path": "[assembly:/_pro/scenes/missions/skunk/versus_targets_whittleton.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "dugong",
-			"path": "[assembly:/_pro/scenes/missions/rocky/versus_items_ambrose.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "dugong",
-			"path": "[assembly:/_pro/scenes/missions/rocky/versus_entrance_ambrose.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "dugong",
-			"path": "[assembly:/_pro/scenes/missions/rocky/versus_targets_ambrose.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "theark",
-			"path": "[assembly:/_pro/scenes/missions/theark/versus_items_sgail.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "theark",
-			"path": "[assembly:/_pro/scenes/missions/theark/versus_entrance_sgail.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "theark",
-			"path": "[assembly:/_pro/scenes/missions/theark/versus_targets_sgail.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "greedy",
-			"path": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/versus_items_newyork.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "greedy",
-			"path": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/versus_entrance_newyork.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "greedy",
-			"path": "[assembly:/_pro/scenes/missions/greedy/mission_raccoon/versus_targets_newyork.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/golden/mission_gecko/versus_items_dubai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/golden/mission_gecko/versus_entrance_dubai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "super",
-			"path": "[assembly:/_pro/scenes/missions/golden/mission_gecko/versus_targets_dubai.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "ancestral",
-			"path": "[assembly:/_pro/scenes/missions/ancestral/versus_items_dartmoor.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "ancestral",
-			"path": "[assembly:/_pro/scenes/missions/ancestral/versus_entrance_dartmoor.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "ancestral",
-			"path": "[assembly:/_pro/scenes/missions/ancestral/versus_targets_dartmoor.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "edgy",
-			"path": "[assembly:/_pro/scenes/missions/edgy/mission_fox/versus_items_berlin.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "edgy",
-			"path": "[assembly:/_pro/scenes/missions/edgy/mission_fox/versus_entrance_berlin.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "edgy",
-			"path": "[assembly:/_pro/scenes/missions/edgy/mission_fox/versus_targets_berlin.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "wet",
-			"path": "[assembly:/_pro/scenes/missions/wet/versus_items_chongqing.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "wet",
-			"path": "[assembly:/_pro/scenes/missions/wet/versus_entrance_chongqing.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "wet",
-			"path": "[assembly:/_pro/scenes/missions/wet/versus_targets_chongqing.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "elegant",
-			"path": "[assembly:/_pro/scenes/missions/elegant/versus_items_mendoza.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "elegant",
-			"path": "[assembly:/_pro/scenes/missions/elegant/versus_entrance_mendoza.brick].entitytype"
-		},
-		{
-			"type": "entity",
-			"partition": "elegant",
-			"path": "[assembly:/_pro/scenes/missions/elegant/versus_targets_mendoza.brick].entitytype"
-		}
-	],
 	"options": [
 		{
-			"name": "Add to Game Modes menu",
+			"id": "change-this-to-something-else-79157961118fa1e5",
 			"type": "conditional",
-			"condition": "\"BurnTheWitch.HeritageUI\" not in config.loadOrder",
-			"contentFolders": ["gamemodesmenu"]
+			"condition": "!mod_enabled(`BurnTheWitch.HeritageUI@14.0.3`)",
+			"data": { "contentFolders": ["gamemodesmenu"] }
 		}
 	]
 }
