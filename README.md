@@ -3,4 +3,4 @@ Adds the necessary entities so HITMAN World of Assassination can support Ghost M
 
 ---
 
-`HITMAPS.GhostModeEnabler` v3.1.0, by MrMike, ReisMiner, Anthony Fuller. This README was automatically generated from the mod's manifest.
+`HITMAPS.GhostModeEnabler` v3.1.1, by MrMike, ReisMiner, Anthony Fuller. This README was automatically generated from the mod's manifest.
