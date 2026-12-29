@@ -83,7 +83,7 @@
 	},
 	"options": [
 		{
-			"id": "change-this-to-something-else-79157961118fa1e5",
+			"id": "gamemodesmenu",
 			"type": "conditional",
 			"condition": "!mod_enabled(`BurnTheWitch.HeritageUI@14.0.3`)",
 			"data": {
